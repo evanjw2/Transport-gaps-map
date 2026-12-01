@@ -4,6 +4,7 @@ import {
   zoned, localDay, whenOf, classifyCause, describeEffect, normalizeMvg, eventOccurrence, normalizeEvents,
   normalizeWeather, normalizeAlerts, normalizeNews, summarizeRoads, buildHeadsUps, buildBriefing, linesLabel, Weather,
   extractNotice, stopDirectory, computeAlternatives, matchTips, normName,
+  normalizeArea,
 } from './briefing.mjs';
 import { createRequire } from 'node:module';
 const Network = createRequire(import.meta.url)('../extension/network.js');
@@ -233,4 +234,14 @@ test('line paths: branches kept, express shortcuts and duplicates dropped, loops
   // a one-way loop P>Q>R>P is not a shortcut: going round is much longer than any single hop
   const loop = selectPaths(new Map([['P>Q>R>S', 50]]), { coords: new Map([['P', [48, 11]], ['Q', [48.01, 11]], ['R', [48.01, 11.01]], ['S', [48, 11.01]]]) });
   assert.equal(loop.paths.flat().length, 4);
+});
+
+test('event areas are validated for the trip planner', () => {
+  const area = normalizeArea({ radiusM: 450, blocks: ['tram', 'bus', 'rocket'], stopsClosed: ['ubahn'], walk: 'around', label: 'March' }, { lat: 48.14, lng: 11.57 });
+  assert.deepEqual(area, { lat: 48.14, lng: 11.57, radiusM: 450, label: 'March', blocks: ['tram', 'bus'], stopsClosed: ['ubahn'], walk: 'around' });
+  assert.equal(normalizeArea({ radiusM: 99999, blocks: ['ubahn'] }, { lat: 48, lng: 11 }).radiusM, 5000);
+  assert.equal(normalizeArea({ blocks: [] }, { lat: 48, lng: 11 }), null);
+  const noCentre = normalizeArea({ blocks: ['ubahn'] }, null);
+  assert.equal(noCentre.lat, null);
+  assert.equal(noCentre.radiusM, undefined);
 });

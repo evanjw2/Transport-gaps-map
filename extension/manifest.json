@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Transport Gaps — Munich this morning",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Daily Munich briefing of transport disruptions, strikes, protests, big events, roadworks and snow or rain, next to Google Maps.",
   "action": {
     "default_title": "Munich this morning",

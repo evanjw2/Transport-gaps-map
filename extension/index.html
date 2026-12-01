@@ -13,24 +13,31 @@
     <script defer src="vendor/qrcode.js"></script>
     <script defer src="weather-codes.js"></script>
     <script defer src="network.js"></script>
+    <script defer src="router.js"></script>
     <script defer src="data/lines.js"></script>
     <script defer src="data/today.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="./"><span class="logo" aria-hidden="true">🚎</span> TRANSPORT GAPS <small>· München</small></a>
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">🚎</span> <span class="brand-text">TRANSPORT GAPS</span> <small>· München</small></a>
       <span class="fresh" id="freshness" role="status">Loading…</span>
       <button class="icon-btn" id="share-btn" type="button" aria-haspopup="dialog"><span aria-hidden="true">▦</span> <span class="label">Share</span></button>
       <button class="icon-btn" id="about-btn" type="button" aria-haspopup="dialog" aria-label="About and sources"><span aria-hidden="true">ⓘ</span></button>
     </header>
 
     <main class="layout" id="app">
-      <div class="side" id="side">
+      <div class="side" id="side" data-sheet="half">
+        <div class="sheet-bar" id="sheet-bar">
+          <button class="sheet-grab" id="sheet-grab" type="button" aria-label="Make the briefing bigger or smaller"><span aria-hidden="true"></span></button>
+          <button class="sheet-hide" id="sheet-hide" type="button" aria-label="Hide the briefing and show only the map"><span class="desk">◀ Hide panel</span><span class="phone" aria-hidden="true">✕</span></button>
+        </div>
+        <div class="side-scroll" id="side-scroll">
+        <button class="trip-bar" id="trip-bar" type="button" hidden></button>
         <section class="hero" aria-labelledby="status-title">
           <div class="eyebrow" id="hero-date">Munich this morning</div>
           <div class="status-card" id="status-card">
-            <div class="status-line"><span class="status-emoji" id="status-emoji" aria-hidden="true">⏳</span><h1 id="status-title">Loading the briefing…</h1></div>
+            <div class="status-line"><span class="status-emoji" id="status-emoji" aria-hidden="true">⏳</span><h1 id="status-title">Loading the briefing…</h1><button class="btn primary plan-quick" id="plan-quick" type="button">🧭 Plan a trip</button></div>
             <p class="status-sentence" id="status-sentence"></p>
             <div class="weather-strip" id="weather-strip" hidden></div>
             <div id="alerts"></div>
@@ -40,37 +47,48 @@
         </section>
 
         <section class="feed">
-          <section class="netboard" id="netboard" aria-labelledby="net-title" hidden>
-            <div class="section-head"><h2 id="net-title">🚦 Lines right now</h2><span id="net-updated"></span></div>
-            <p class="net-summary" id="net-summary"></p>
-            <div id="net-rows"></div>
-            <div class="line-focus" id="line-focus" hidden></div>
-          </section>
+          <section class="planner" id="planner" aria-labelledby="plan-title" hidden></section>
 
-          <div class="section-head"><h2>Today’s heads-ups</h2><span id="headsup-count"></span></div>
-          <div id="headsups"></div>
+          <details class="fold" id="fold-net" data-fold="net" hidden>
+            <summary class="section-head"><h2 id="net-title">🚦 Lines right now</h2><span id="net-updated"></span></summary>
+            <section class="netboard" id="netboard" aria-labelledby="net-title">
+              <p class="net-summary" id="net-summary"></p>
+              <div id="net-rows"></div>
+            </section>
+          </details>
+          <div class="line-focus" id="line-focus" hidden></div>
 
-          <div class="section-head"><h2>Everything we found</h2><span id="list-count" role="status" aria-live="polite"></span></div>
-          <label class="sr-only" for="search">Search lines, stations or streets</label>
-          <input class="search" id="search" type="search" placeholder="Search U6, Marienplatz, strike…" autocomplete="off" maxlength="80">
-          <div class="chips" id="filters" aria-label="Filter by cause"></div>
-          <div class="toggle-row">
-            <label><input type="checkbox" id="show-examples" checked> Show example scenarios</label>
-            <label><input type="checkbox" id="show-ongoing"> Long-running works</label>
-          </div>
-          <div id="list"></div>
+          <details class="fold" id="fold-headsups" data-fold="headsups">
+            <summary class="section-head"><h2>⚠️ Today’s heads-ups</h2><span id="headsup-count"></span></summary>
+            <div id="headsups"></div>
+          </details>
+
+          <details class="fold" id="fold-list" data-fold="list">
+            <summary class="section-head"><h2>📋 Everything we found</h2><span id="list-count" role="status" aria-live="polite"></span></summary>
+            <label class="sr-only" for="search">Search lines, stations or streets</label>
+            <input class="search" id="search" type="search" placeholder="Search U6, Marienplatz, strike…" autocomplete="off" maxlength="80">
+            <div class="chips" id="filters" aria-label="Filter by cause"></div>
+            <div class="toggle-row">
+              <label><input type="checkbox" id="show-examples" checked> Show example scenarios</label>
+              <label><input type="checkbox" id="show-ongoing"> Long-running works</label>
+            </div>
+            <div id="list"></div>
+          </details>
 
           <footer class="foot">
-            <p><strong>Awareness, not rerouting.</strong> Missing reports never mean all clear. Always check the operator before travelling.</p>
+            <p><strong>Awareness first.</strong> Suggested routes are estimates from the timetable network and today’s reports. Missing reports never mean all clear. Always check the operator before travelling.</p>
             <p id="foot-sources"></p>
             <p><a href="munich-map.html#roads">Advanced roadworks explorer &amp; Google My Maps export</a> · <a href="https://github.com/evanjw2/Transport-gaps-map" target="_blank" rel="noopener noreferrer">GitHub</a></p>
           </footer>
         </section>
+        </div>
       </div>
+      <button class="reopen" id="sheet-open" type="button" hidden><span id="reopen-status">Briefing</span><span class="reopen-cta">▲ Show briefing</span></button>
 
       <section class="map-wrap" aria-label="Map of today’s disruptions">
         <div id="map" tabindex="0" aria-label="Interactive map. Drag to move, use plus and minus to zoom."></div>
-        <div class="map-tools">
+        <div class="map-tools" id="map-tools">
+          <button class="map-toggle layers-btn" id="layers-btn" type="button" aria-expanded="false" aria-controls="map-tools">🗂️ Layers</button>
           <label class="map-toggle"><input type="checkbox" id="layer-hubs" checked> 🚉 Live delays</label>
           <label class="map-toggle"><input type="checkbox" id="layer-weather" checked> 🌨️ Weather</label>
           <label class="map-toggle"><input type="checkbox" id="layer-roads"> 🦺 All roadworks</label>
