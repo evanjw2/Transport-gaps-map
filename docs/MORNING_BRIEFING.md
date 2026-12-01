@@ -93,6 +93,9 @@ Edit [`data/events.json`](../data/events.json) on GitHub (pencil icon → commit
 | `lat`, `lng` | Optional. Leave them out for city-wide things like strikes; they then stay in the list only. |
 | `lines` | e.g. `["U3", "U6", "S8", "19", "100"]`. The mode is guessed: U… / S… / tram numbers 10–29 / everything else bus. |
 | `severity` | 1 good to know · 2 allow extra time · 3 big impact |
+| `closedStops` | Optional. Stops the listed lines don't serve, e.g. `[{ "id": "de:09162:500", "name": "Münchner Freiheit", "lat": 48.16183, "lng": 11.5863 }]`. They are marked ✕ on the map and the trip planner routes around them. Station ids and positions are in `extension/data/lines.js`. |
+| `area` | Optional. A circle the trip planner routes around, e.g. a march or a strike in one district: `{ "radiusM": 450, "label": "Odeonsplatz march", "blocks": ["tram", "bus"], "stopsClosed": ["ubahn"], "walk": "around" }`. The centre is the event's `lat`/`lng`. `blocks` = can't run inside the circle; `stopsClosed` = runs underneath but doesn't stop inside; `walk: "around"` = people can't walk through (police cordon, march), `"through"` = walking is fine (strike). Optional `reducedWait` (minutes) for an emergency timetable. |
+| Strikes | A `strike` with `modes` (e.g. `["ubahn", "tram", "bus"]`) and no `lines` takes those modes out of the whole network on its days. The planner then uses the S-Bahn and walking, and offers a “Leaving: Thu 3 Dec” choice so people can plan ahead. |
 | `crowd`, `accessibility` | Optional flags |
 
 Events appear from 7 days before they start and disappear when they end. For protests, record only transport-relevant facts (route, time, affected lines), never organisers or participants.

@@ -77,8 +77,25 @@
       "lines": ["100", "U3", "U6"],
       "timing": { "demoDayOffset": 0, "dailyFrom": "14:00", "dailyTo": "17:00" },
       "severity": 2,
-      "advice": "Buses near the route may divert. The U-Bahn usually keeps running underneath.",
+      "area": { "radiusM": 450, "label": "Odeonsplatz march", "blocks": ["tram", "bus"], "stopsClosed": ["ubahn"], "walk": "around" },
+      "advice": "Buses near the route may divert. U-Bahn trains keep running underneath but may not stop at Odeonsplatz; walk around the march.",
       "source": { "name": "Example only: not a real event", "url": "https://stadt.muenchen.de/" }
+    },
+    {
+      "id": "demo-closure-muenchner-freiheit",
+      "cause": "technical",
+      "status": "demo",
+      "title": "U3 and U6 not stopping at Münchner Freiheit",
+      "summary": "EXAMPLE for the prototype: after a signal fault, U3 and U6 are interrupted at Münchner Freiheit (no trains between Giselastraße and Bonner Platz / Dietlindenstraße). Tap “Plan a route around this” to see how the trip planner works around it.",
+      "place": "Münchner Freiheit",
+      "lat": 48.16183,
+      "lng": 11.5863,
+      "lines": ["U3", "U6"],
+      "closedStops": [{ "id": "de:09162:500", "name": "Münchner Freiheit", "lat": 48.16183, "lng": 11.5863 }],
+      "timing": { "demoDayOffset": 0, "dailyFrom": "05:00", "dailyTo": "23:59" },
+      "severity": 3,
+      "advice": "Use Giselastraße or Bonner Platz and walk about 8 minutes, or take tram 23 / bus 59.",
+      "source": { "name": "Example only: not a real disruption", "url": "https://www.mvg.de/" }
     },
     {
       "id": "demo-warning-strike",

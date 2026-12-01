@@ -1,6 +1,6 @@
 {
   "name": "transport-gaps-map",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Munich morning briefing of transport disruptions, strikes, protests, events, roadworks and weather.",
   "scripts": {

@@ -417,6 +417,20 @@ export function eventOccurrence(timing = {}, now, horizonDays = 7) {
   return null;
 }
 
+const AREA_MODES = new Set(['ubahn', 'sbahn', 'tram', 'bus']);
+export function normalizeArea(area, centre) {
+  if (!area || typeof area !== 'object') return null;
+  const lat = Number.isFinite(area.lat) ? area.lat : centre?.lat;
+  const lng = Number.isFinite(area.lng) ? area.lng : centre?.lng;
+  const radiusM = Math.min(5000, Math.max(100, Number(area.radiusM) || 500));
+  const modes = list => (Array.isArray(list) ? list.filter(m => AREA_MODES.has(m)) : []);
+  const out = { lat: Number.isFinite(lat) ? lat : null, lng: Number.isFinite(lng) ? lng : null, radiusM, label: typeof area.label === 'string' ? area.label.slice(0, 60) : null,
+    blocks: modes(area.blocks), stopsClosed: modes(area.stopsClosed), walk: area.walk === 'around' ? 'around' : 'through' };
+  if (Number(area.reducedWait) > 0) { out.reducedWait = Math.min(30, Number(area.reducedWait)); out.reducedModes = modes(area.reducedModes || area.blocks); }
+  if (out.lat == null || out.lng == null) delete out.radiusM;
+  return out.blocks.length || out.stopsClosed.length || out.reducedWait || out.walk === 'around' ? out : null;
+}
+
 export function normalizeEvents(file, now, horizonDays = 7) {
   const items = [];
   const problems = [];
@@ -439,6 +453,10 @@ export function normalizeEvents(file, now, horizonDays = 7) {
       series: occurrence.series || null,
       location: located ? { lat: event.lat, lng: event.lng, precision: 'approximate' } : null,
       points: located ? [[event.lat, event.lng, event.place || event.title]] : [],
+      // optional: stops the event's lines don't serve, e.g. [{ "id": "de:09162:500", "name": "Münchner Freiheit", "lat": 48.16, "lng": 11.586 }]
+      // optional: a circle the trip planner routes around (see docs/MORNING_BRIEFING.md)
+      area: normalizeArea(event.area, located ? event : null),
+      stops: (event.closedStops || []).filter(st => st?.name && Number.isFinite(st.lat) && Number.isFinite(st.lng)).map(st => ({ id: st.id || null, name: st.name, lat: st.lat, lng: st.lng, role: 'closed' })),
       crowd: Boolean(event.crowd), accessibility: Boolean(event.accessibility),
       advice: event.advice || '',
       source: event.source?.url?.startsWith('https://') ? event.source : null,
