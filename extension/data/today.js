@@ -2,8 +2,8 @@
 globalThis.TransportGapsToday = {
  "schema": 1,
  "city": "Munich",
- "generatedAt": "2026-12-01T23:47:43.296Z",
- "localDay": "2026-12-02",
+ "generatedAt": "2026-12-03T04:54:55.039Z",
+ "localDay": "2026-12-03",
  "timeZone": "Europe/Berlin",
  "overall": {
   "level": 3,
@@ -15,10 +15,10 @@ globalThis.TransportGapsToday = {
   {
    "id": "hu-weather",
    "level": 3,
-   "icon": "🧊",
+   "icon": "🌫️",
    "title": "Icy conditions: careful on stairs and platforms",
    "why": [
-    "🧊 Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams.",
+    "🌫️ Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams.",
     "🚇 Tip: the U-Bahn runs underground and copes best with snow and ice.",
     "⚠️ DWD: Official WARNING of FROST",
     "⚠️ DWD: Official WARNING of ICY SURFACES"
@@ -34,7 +34,7 @@ globalThis.TransportGapsToday = {
    "title": "Münchner Freiheit: expect disruption",
    "why": [
     "🔧 U3 and U6 not stopping at Münchner Freiheit (example)",
-    "🧊 Freezing drizzle makes everything a bit slower"
+    "🌫️ Fog makes everything a bit slower"
    ],
    "where": "Münchner Freiheit",
    "location": {
@@ -56,7 +56,7 @@ globalThis.TransportGapsToday = {
     "📣 Demonstration march Odeonsplatz → Königsplatz (example)",
     "🎟️ Christmas market crowds at Marienplatz",
     "🦺 2 roadworks/planned works nearby",
-    "🧊 Freezing drizzle makes everything a bit slower"
+    "🌫️ Fog makes everything a bit slower"
    ],
    "where": "Odeonsplatz",
    "location": {
@@ -65,8 +65,8 @@ globalThis.TransportGapsToday = {
     "precision": "approximate"
    },
    "related": [
-    "road-155o0o9",
     "road-15pn827",
+    "road-169mfg5",
     "event-demo-march-odeonsplatz",
     "event-christkindlmarkt-marienplatz-2026"
    ],
@@ -80,7 +80,7 @@ globalThis.TransportGapsToday = {
    "why": [
     "♿ Lift out of service at Sendlinger Tor (example)",
     "🦺 4 roadworks/planned works nearby",
-    "🧊 Freezing drizzle makes everything a bit slower"
+    "🌫️ Fog makes everything a bit slower"
    ],
    "where": "Sendlinger Tor",
    "location": {
@@ -89,7 +89,7 @@ globalThis.TransportGapsToday = {
     "precision": "approximate"
    },
    "related": [
-    "road-175c4ig",
+    "road-17fbq7f",
     "mvg-pvybj3",
     "mvg-g497o0",
     "mvg-f71p3u",
@@ -104,7 +104,7 @@ globalThis.TransportGapsToday = {
    "title": "Plan ahead: Warning strike: U-Bahn, tram and MVG buses",
    "includesExamples": true,
    "why": [
-    "Friday 4 Dec, from 03:00 · example",
+    "Saturday 5 Dec, from 03:00 · example",
     "Plan around the S-Bahn, bike or walking. Check MVG for an emergency timetable the day before."
    ],
    "where": "MVG network (city-wide)",
@@ -158,8 +158,8 @@ globalThis.TransportGapsToday = {
    "modes": [
     "ubahn"
    ],
-   "start": "2026-12-02T04:00:00.000Z",
-   "end": "2026-12-02T22:59:00.000Z",
+   "start": "2026-12-03T04:00:00.000Z",
+   "end": "2026-12-03T22:59:00.000Z",
    "series": null,
    "location": {
     "lat": 48.16183,
@@ -211,8 +211,8 @@ globalThis.TransportGapsToday = {
     "tram",
     "bus"
    ],
-   "start": "2026-12-04T02:00:00.000Z",
-   "end": "2026-12-04T22:59:00.000Z",
+   "start": "2026-12-05T02:00:00.000Z",
+   "end": "2026-12-05T22:59:00.000Z",
    "series": null,
    "location": null,
    "points": [],
@@ -233,145 +233,7 @@ globalThis.TransportGapsToday = {
    ]
   },
   {
-   "id": "mvg-1phx04u",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus N40/N41: closure",
-   "original": "Aberlestraße \u003c> Poccistraße: Umleitung wegen Neubau der Eisenbahnbrücke in der Lindwurmstraße",
-   "details": "Wegen des Abbruchs und Neubaus der Eisenbahnbrücke in der Lindwurmstraße werden die Nachtlinien N40 > Kieferngarten und N41 > Feldmoching Bf. bis vsl. Mitte August 2028 zwischen Aberlestraße und Poccistraße umgeleitet. Die (H) Aberlestraße ist während der gesamten Bauzeit in die Bavariastraße verlegt. Während der Vollsperrung von Dienstag, 21. Oktober bis vsl. Freitag, 19. Dezember 2025 werden die Busse in beiden…",
-   "place": "Aberlestraße · Poccistraße",
-   "lines": [
-    {
-     "label": "N40",
-     "mode": "bus"
-    },
-    {
-     "label": "N41",
-     "mode": "bus"
-    }
-   ],
-   "start": "2025-10-30T23:01:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.122346,
-    "lng": 11.544573,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.122346,
-     11.544573,
-     "Aberlestraße"
-    ],
-    [
-     48.125212,
-     11.549828,
-     "Poccistraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1131",
-     "name": "Aberlestraße",
-     "lat": 48.122346,
-     "lng": 11.544573,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:30",
-     "name": "Poccistraße",
-     "lat": 48.125212,
-     "lng": 11.549828,
-     "role": "end"
-    }
-   ],
-   "segments": [
-    "Affected section: Aberlestraße ↔ Poccistraße"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": [
-    {
-     "type": "switch",
-     "from": "Poccistraße",
-     "to": {
-      "id": "de:09162:30",
-      "name": "Poccistraße",
-      "lat": 48.125212,
-      "lng": 11.549828
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "U3",
-       "mode": "ubahn"
-      },
-      {
-       "label": "U6",
-       "mode": "ubahn"
-      },
-      {
-       "label": "62",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Poccistraße, other lines still stop: U3, U6, Bus 62"
-    },
-    {
-     "type": "switch",
-     "from": "Aberlestraße",
-     "to": {
-      "id": "de:09162:1131",
-      "name": "Aberlestraße",
-      "lat": 48.122346,
-      "lng": 11.544573
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "132",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Aberlestraße, other lines still stop: Bus 132"
-    },
-    {
-     "type": "walk",
-     "from": "Aberlestraße",
-     "to": {
-      "id": "de:09162:1103",
-      "name": "Sendlinger Kirche",
-      "lat": 48.12198,
-      "lng": 11.541151
-     },
-     "minutes": 4,
-     "lines": [
-      {
-       "label": "53",
-       "mode": "bus"
-      },
-      {
-       "label": "133",
-       "mode": "bus"
-      },
-      {
-       "label": "153",
-       "mode": "bus"
-      }
-     ],
-     "text": "From Aberlestraße, walk ~4 min to Sendlinger Kirche: Bus 53, Bus 133, Bus 153"
-    }
-   ]
-  },
-  {
-   "id": "road-ith5m1",
+   "id": "road-hzicj4",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -401,7 +263,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-ijhjx2",
+   "id": "road-m5cdxp",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -431,7 +293,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1dqowny",
+   "id": "road-1aeqiub",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -461,7 +323,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1hh0dmb",
+   "id": "road-1kiz5qz",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -521,7 +383,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-tuxj1b",
+   "id": "road-1xt0mtm",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -551,7 +413,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-zfcdzq",
+   "id": "road-1wxit38",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -581,7 +443,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1ln0q0u",
+   "id": "road-1jz33v0",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -602,6 +464,36 @@ globalThis.TransportGapsToday = {
      48.13463455,
      11.58490147,
      "Liebherrstr. 8"
+    ]
+   ],
+   "advice": "Affects road traffic and buses on this street; footpaths may be narrowed.",
+   "source": {
+    "name": "Landeshauptstadt München · Mobilitätsreferat (dl-de/by-2-0)",
+    "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata"
+   }
+  },
+  {
+   "id": "road-1d0zzv1",
+   "cause": "roadworks",
+   "status": "official",
+   "severity": 2,
+   "title": "Eduard-Schmid-Str. 3: full closure of the affected section",
+   "original": "Parkbuchten gesperrt (beidseitig), Vollsperre der Fahrbahn, Aufhebung der Einbahnregelung, Haltverbote (beidseitig) · Parkbucht,Fahrbahn",
+   "details": "Works: Baustelleneinrichtungsfläche",
+   "place": "Eduard-Schmid-Str. 3",
+   "lines": [],
+   "start": "2026-10-31T23:00:00.000Z",
+   "end": "2026-12-30T22:59:00.000Z",
+   "location": {
+    "lat": 48.127425819411755,
+    "lng": 11.580212199411763,
+    "precision": "footprint"
+   },
+   "points": [
+    [
+     48.127425819411755,
+     11.580212199411763,
+     "Eduard-Schmid-Str. 3"
     ]
    ],
    "advice": "Affects road traffic and buses on this street; footpaths may be narrowed.",
@@ -641,27 +533,27 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1955k5f",
+   "id": "road-1ch0sh3",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
-   "title": "Eduard-Schmid-Str. 3: full closure of the affected section",
-   "original": "Parkbuchten gesperrt (beidseitig), Vollsperre der Fahrbahn, Aufhebung der Einbahnregelung, Haltverbote (beidseitig) · Parkbucht,Fahrbahn",
-   "details": "Works: Baustelleneinrichtungsfläche",
-   "place": "Eduard-Schmid-Str. 3",
+   "title": "Eduard-Schmid-Str. 4: full closure of the affected section",
+   "original": "Gehweg verengt bzw. untertunnelt, Parkbuchten gesperrt (beidseitig), Vollsperre der Fahrbahn, Aufhebung der Einbahnregelung, Haltverbote (beidseitig) · Gehweg,Parkbucht,Fahrbahn",
+   "details": "Works: Baustelleneinrichtungsfläche+Gerüst mit Tunnel",
+   "place": "Eduard-Schmid-Str. 4",
    "lines": [],
    "start": "2026-10-31T23:00:00.000Z",
    "end": "2026-12-30T22:59:00.000Z",
    "location": {
-    "lat": 48.127425819411755,
-    "lng": 11.580212199411763,
+    "lat": 48.12727738941176,
+    "lng": 11.579896827647056,
     "precision": "footprint"
    },
    "points": [
     [
-     48.127425819411755,
-     11.580212199411763,
-     "Eduard-Schmid-Str. 3"
+     48.12727738941176,
+     11.579896827647056,
+     "Eduard-Schmid-Str. 4"
     ]
    ],
    "advice": "Affects road traffic and buses on this street; footpaths may be narrowed.",
@@ -701,37 +593,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1d0zzv1",
-   "cause": "roadworks",
-   "status": "official",
-   "severity": 2,
-   "title": "Eduard-Schmid-Str. 4: full closure of the affected section",
-   "original": "Gehweg verengt bzw. untertunnelt, Parkbuchten gesperrt (beidseitig), Vollsperre der Fahrbahn, Aufhebung der Einbahnregelung, Haltverbote (beidseitig) · Gehweg,Parkbucht,Fahrbahn",
-   "details": "Works: Baustelleneinrichtungsfläche+Gerüst mit Tunnel",
-   "place": "Eduard-Schmid-Str. 4",
-   "lines": [],
-   "start": "2026-10-31T23:00:00.000Z",
-   "end": "2026-12-30T22:59:00.000Z",
-   "location": {
-    "lat": 48.12727738941176,
-    "lng": 11.579896827647056,
-    "precision": "footprint"
-   },
-   "points": [
-    [
-     48.12727738941176,
-     11.579896827647056,
-     "Eduard-Schmid-Str. 4"
-    ]
-   ],
-   "advice": "Affects road traffic and buses on this street; footpaths may be narrowed.",
-   "source": {
-    "name": "Landeshauptstadt München · Mobilitätsreferat (dl-de/by-2-0)",
-    "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata"
-   }
-  },
-  {
-   "id": "road-175c4ig",
+   "id": "road-17fbq7f",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -913,7 +775,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1cdc0sp",
+   "id": "road-b6q4cg",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -943,7 +805,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-155o0o9",
+   "id": "road-15pn827",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -973,7 +835,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-15pn827",
+   "id": "road-169mfg5",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -1157,7 +1019,7 @@ globalThis.TransportGapsToday = {
    "severity": 2,
    "title": "S6: replacement buses",
    "original": "Ebersberg: Bauarbeiten - Zwischen Grafing Bahnhof und Ebersberg kommt es von Dienstag, 01. Dezember 2026, 05:00 Uhr, bis Freitag, 11. Dezember 2026, 04:00 Uhr, wegen eingeschränkter Gleisverfügbarkeit zu Verspätungen und kurzfristigen Zugausfällen❗",
-   "details": "Folgende S-Bahnen fallen zwischen Grafing Bahnhof und Ebersberg aus: Abfahrt Grafing Bahnhof 07:31 Uhr - Ankunft Ebersberg 07:38 Uhr Abfahrt Ebersberg 07:22 Uhr - Ankunft Grafing Bahnhof 07:29 UhrFür diese Züge ist ein Ersatzverkehr mit Bus eingerichtet. ℹ️ Die Züge der SOB (RB48) wenden bereits bis auf einzelne Fahrten in Ebersberg. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges. Grund für…",
+   "details": "Folgende S-Bahnen fallen zwischen Grafing Bahnhof und Ebersberg aus: Abfahrt Grafing Bahnhof 07:31 Uhr - Ankunft Ebersberg 07:38 Uhr Abfahrt Ebersberg 07:22 Uhr - Ankunft Grafing Bahnhof 07:29 UhrFür diese Züge ist ein Ersatzverkehr mit Bus eingerichtet. ❗Für die entfallende Fahrt ab Grafing 07:31 Uhr nutzen sie bitte auch die davor fahrende S-Bahn: Abfahrt Grafing Bahnhof 07:11 Uhr → Ankunft Ebersberg 07:18 Uhr…",
    "place": "S6 (line-wide)",
    "lines": [
     {
@@ -1165,7 +1027,7 @@ globalThis.TransportGapsToday = {
      "mode": "sbahn"
     }
    ],
-   "start": "2026-11-30T19:36:00.000Z",
+   "start": "2026-12-01T04:00:00.000Z",
    "end": "2026-12-11T03:00:00.000Z",
    "location": null,
    "points": [],
@@ -1208,8 +1070,8 @@ globalThis.TransportGapsToday = {
     "bus",
     "ubahn"
    ],
-   "start": "2026-12-02T13:00:00.000Z",
-   "end": "2026-12-02T16:00:00.000Z",
+   "start": "2026-12-03T13:00:00.000Z",
+   "end": "2026-12-03T16:00:00.000Z",
    "series": null,
    "location": {
     "lat": 48.1429,
@@ -1796,6 +1658,31 @@ globalThis.TransportGapsToday = {
      48.184349,
      11.584692,
      "Domagkstraße West"
+    ],
+    [
+     48.183116,
+     11.596145,
+     "Gertrud-Grunow-Straße"
+    ],
+    [
+     48.179755,
+     11.58921,
+     "Anni-Albers-Straße"
+    ],
+    [
+     48.181744,
+     11.584916,
+     "Griegstraße"
+    ],
+    [
+     48.183798,
+     11.590279,
+     "Domagkstraße"
+    ],
+    [
+     48.178168,
+     11.585249,
+     "Freiligrathstraße"
     ]
    ],
    "stops": [
@@ -1812,6 +1699,41 @@ globalThis.TransportGapsToday = {
      "lat": 48.184349,
      "lng": 11.584692,
      "role": "end"
+    },
+    {
+     "id": "de:09162:448",
+     "name": "Gertrud-Grunow-Straße",
+     "lat": 48.183116,
+     "lng": 11.596145,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:988",
+     "name": "Anni-Albers-Straße",
+     "lat": 48.179755,
+     "lng": 11.58921,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:423",
+     "name": "Griegstraße",
+     "lat": 48.181744,
+     "lng": 11.584916,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:502",
+     "name": "Domagkstraße",
+     "lat": 48.183798,
+     "lng": 11.590279,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:458",
+     "name": "Freiligrathstraße",
+     "lat": 48.178168,
+     "lng": 11.585249,
+     "role": "listed"
     }
    ],
    "segments": [
@@ -2850,69 +2772,6 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "mvg-1rykdnf",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "S2: replacement buses",
-   "original": "Ersatzverkehr zwischen Erdweg und Altomünster und Fahrplanänderungen zwischen Dachau und München Ost (bis 02.12.26)",
-   "details": "Wegen zusätzlicher Sanierungsarbeiten am Gleisuntergrund bleibt die Strecke zwischen Erdweg und Altomünster voraussichtlich bis einschließlich 02.12.26 gesperrt. Zwischen Erdweg und Altomünster besteht Ersatzverkehr mit Bussen. In der Nacht 23./24.11. von 21 bis 3 Uhr wird der Ersatzverkehr bis Dachau erweitert. Zwischen Erdweg und Dachau fahren Pendel-S-Bahnen im 30-Minuten-Takt. In und aus Richtung München ist in…",
-   "place": "Dachau Bahnhof · München, Ostbahnhof",
-   "lines": [
-    {
-     "label": "S2",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-11-01T19:00:00.000Z",
-   "end": "2026-12-02T03:00:00.000Z",
-   "location": {
-    "lat": 48.254497,
-    "lng": 11.443252,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.254497,
-     11.443252,
-     "Dachau Bahnhof"
-    ],
-    [
-     48.12815,
-     11.604545,
-     "München, Ostbahnhof"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09174:6800",
-     "name": "Dachau Bahnhof",
-     "lat": 48.254497,
-     "lng": 11.443252,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:5",
-     "name": "München, Ostbahnhof",
-     "lat": 48.12815,
-     "lng": 11.604545,
-     "role": "end"
-    }
-   ],
-   "segments": [
-    "Affected section: Dachau ↔ München Ost"
-   ],
-   "operatorAdvice": [
-    "Replacement buses (SEV) cover the affected section.",
-    "Expected to last until about 03:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
    "id": "mvg-155gd2l",
    "cause": "works",
    "status": "official",
@@ -3546,7 +3405,7 @@ globalThis.TransportGapsToday = {
    "title": "Bus X36: timetable change",
    "original": "Fahrplanwechsel: Geänderter Linienweg Allach Bf. - U-Bf. Studentenstadt",
    "details": "Die Buslinie X36 fährt ab dem Fahrplanwechsel zwischen Allach Bf., Olympia-Einkaufszentrum, Oberwiesenfeld, Frankfurter Ring und Studentenstadt. Die (H) Alte Heide wird künftig von der Buslinie 177 bedient. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Alte Heide",
+   "place": "Bus X36 (line-wide)",
    "lines": [
     {
      "label": "X36",
@@ -3555,82 +3414,12 @@ globalThis.TransportGapsToday = {
    ],
    "start": "2026-11-15T07:00:00.000Z",
    "end": null,
-   "location": {
-    "lat": 48.179097,
-    "lng": 11.60317,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.179097,
-     11.60317,
-     "Alte Heide"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:530",
-     "name": "Alte Heide",
-     "lat": 48.179097,
-     "lng": 11.60317,
-     "role": "listed"
-    }
-   ],
+   "location": null,
+   "points": [],
+   "stops": [],
    "segments": [],
    "operatorAdvice": [],
    "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1n6b72o",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 51/151: stop moved",
-   "original": "(H) Romanplatz in Richtung Aidenbachstraße / Parkstadt Solln wegen Weicheninstandhaltung verlegt",
-   "details": "Wegen Instandhaltungsarbeiten an den Weichen ist die (H) Romanplatz der Buslinien 51 > Aidenbachstraße und 151 > Parkstadt Solln am Mittwoch, 2. Dezember 2026, von ca. 9:00 bis 14:00 Uhr, an den Haltepunkt 7 (nördlich der Einmündung Romanstraße) verlegt.",
-   "place": "Romanplatz",
-   "lines": [
-    {
-     "label": "51",
-     "mode": "bus"
-    },
-    {
-     "label": "151",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-18T08:00:00.000Z",
-   "end": "2026-12-02T13:00:00.000Z",
-   "location": {
-    "lat": 48.155071,
-    "lng": 11.511452,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.155071,
-     11.511452,
-     "Romanplatz"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:215",
-     "name": "Romanplatz",
-     "lat": 48.155071,
-     "lng": 11.511452,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [
-    "Expected to last until about 14:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
    "source": {
     "name": "MVG service notices",
     "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
@@ -3663,6 +3452,31 @@ globalThis.TransportGapsToday = {
      48.13387,
      11.582922,
      "Isartor"
+    ],
+    [
+     48.135968,
+     11.579518,
+     "Tal"
+    ],
+    [
+     48.137245,
+     11.575421,
+     "Marienplatz"
+    ],
+    [
+     48.135255,
+     11.574927,
+     "Viktualienmarkt"
+    ],
+    [
+     48.134128,
+     11.574595,
+     "Schrannenhalle"
+    ],
+    [
+     48.134559,
+     11.579473,
+     "Zwingerstraße"
     ]
    ],
    "stops": [
@@ -3672,6 +3486,41 @@ globalThis.TransportGapsToday = {
      "lat": 48.13387,
      "lng": 11.582922,
      "role": "end"
+    },
+    {
+     "id": "de:09162:93",
+     "name": "Tal",
+     "lat": 48.135968,
+     "lng": 11.579518,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:2",
+     "name": "Marienplatz",
+     "lat": 48.137245,
+     "lng": 11.575421,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:112",
+     "name": "Viktualienmarkt",
+     "lat": 48.135255,
+     "lng": 11.574927,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:165",
+     "name": "Schrannenhalle",
+     "lat": 48.134128,
+     "lng": 11.574595,
+     "role": "listed"
+    },
+    {
+     "id": "de:09162:1071",
+     "name": "Zwingerstraße",
+     "lat": 48.134559,
+     "lng": 11.579473,
+     "role": "listed"
     }
    ],
    "segments": [
@@ -3804,33 +3653,23 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "mvg-n9nqib",
-   "cause": "works",
-   "status": "official",
+   "id": "news-p77rc0",
+   "cause": "news",
+   "topic": "accident",
+   "status": "lead",
    "severity": 1,
-   "title": "S6: delays",
-   "original": "Es kommt zu folgenden Einschränkungen:",
-   "details": "📅 Zeitraum: 02. März auf 03. März 2027 von 22:00 Uhr bis 03:00 Uhr 🚈 Linie: S 6 🚧 Streckenabschnitt: Ostbahnhof ↔ Ebersberg ❌ Einschränkungen: mit Zugausfällen, 60-Minuten-Takt und Verspätungen ℹ️ Grund: Instandhaltungsarbeiten Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.",
-   "place": "S6 (line-wide)",
-   "lines": [
-    {
-     "label": "S6",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-12-01T08:10:00.000Z",
-   "end": "2027-03-03T02:00:00.000Z",
+   "title": "Tödlicher Unfall in München: Regionalbahn erfasst Mann am Gleis",
+   "details": "Headline from local news. Transport impact not confirmed: open the article to check.",
+   "place": "Munich (location not extracted)",
+   "lines": [],
+   "start": "2026-12-02T12:24:51.000Z",
+   "end": null,
    "location": null,
    "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [
-    "Expected to last until about 03:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
+   "advice": "Treat as a lead, not a confirmed disruption.",
    "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
+    "name": "tz.de München (headlines)",
+    "url": "https://www.tz.de/muenchen/stadt/sendling-westpark-ort43336/unfall-in-muenchen-mann-von-regionalbahn-erfasst-94618908.html"
    }
   },
   {
@@ -3862,8 +3701,8 @@ globalThis.TransportGapsToday = {
    "modes": [
     "ubahn"
    ],
-   "start": "2026-12-02T04:00:00.000Z",
-   "end": "2026-12-02T22:59:00.000Z",
+   "start": "2026-12-03T04:00:00.000Z",
+   "end": "2026-12-03T22:59:00.000Z",
    "series": null,
    "location": {
     "lat": 48.1334,
@@ -3943,8 +3782,8 @@ globalThis.TransportGapsToday = {
     "sbahn",
     "ubahn"
    ],
-   "start": "2026-12-02T09:00:00.000Z",
-   "end": "2026-12-02T20:00:00.000Z",
+   "start": "2026-12-03T09:00:00.000Z",
+   "end": "2026-12-03T20:00:00.000Z",
    "series": {
     "from": "2026-11-20",
     "to": "2026-12-24"
@@ -3998,8 +3837,8 @@ globalThis.TransportGapsToday = {
    "modes": [
     "ubahn"
    ],
-   "start": "2026-12-02T15:00:00.000Z",
-   "end": "2026-12-02T22:00:00.000Z",
+   "start": "2026-12-03T15:00:00.000Z",
+   "end": "2026-12-03T22:00:00.000Z",
    "series": {
     "from": "2026-11-24",
     "to": "2026-12-23"
@@ -4034,111 +3873,111 @@ globalThis.TransportGapsToday = {
     "name": "Altstadt",
     "lat": 48.1372,
     "lng": 11.5755,
-    "temperature": -0.5,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
+    "temperature": -1.9,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.5,
-     "max": 3.9,
+     "min": -2.2,
+     "max": 0.9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
      "icon": "🌨️",
      "label": "Snow grains"
     },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    },
    {
     "id": "schwabing",
     "name": "Schwabing",
     "lat": 48.165,
     "lng": 11.586,
-    "temperature": -1.2,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
+    "temperature": -1.7,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -1.2,
-     "max": 3.9,
+     "min": -2.2,
+     "max": 0.2,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
      "icon": "🌨️",
      "label": "Snow grains"
     },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    },
    {
     "id": "maxvorstadt",
     "name": "Maxvorstadt",
     "lat": 48.15,
     "lng": 11.568,
-    "temperature": -0.8,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
+    "temperature": -1.6,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.9,
-     "max": 4.1,
+     "min": -2.1,
+     "max": 0.5,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
      "icon": "🌨️",
      "label": "Snow grains"
     },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    },
    {
     "id": "neuhausen",
     "name": "Neuhausen",
     "lat": 48.155,
     "lng": 11.533,
-    "temperature": -0.7,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
+    "temperature": -1.7,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.8,
-     "max": 4.2,
+     "min": -2.1,
+     "max": 0.5,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
      "icon": "🌨️",
      "label": "Snow grains"
     },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    },
    {
     "id": "pasing",
     "name": "Pasing",
     "lat": 48.149,
     "lng": 11.461,
-    "temperature": -0.4,
-    "code": 77,
-    "icon": "🌨️",
-    "label": "Snow grains",
+    "temperature": -1.7,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.6,
-     "max": 4.3,
+     "min": -2.1,
+     "max": 0.4,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -4154,39 +3993,159 @@ globalThis.TransportGapsToday = {
     "name": "Sendling",
     "lat": 48.118,
     "lng": 11.54,
-    "temperature": -0.1,
-    "code": 51,
-    "icon": "🌦️",
-    "label": "Light drizzle",
+    "temperature": -1.9,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.2,
-     "max": 3.7,
+     "min": -2.3,
+     "max": 0.9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
-     "icon": "🌧️",
-     "label": "Light rain"
+     "icon": "🌨️",
+     "label": "Snow grains"
     },
     "level": 2,
-    "kind": "ice",
-    "advice": "Wet and freezing: icy patches likely on stops and stairs."
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    },
    {
     "id": "giesing",
     "name": "Giesing",
     "lat": 48.11,
     "lng": 11.585,
-    "temperature": -0.3,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
+    "temperature": -2.2,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.4,
-     "max": 3.6,
+     "min": -2.4,
+     "max": 0.7,
+     "snowfall": 0,
+     "precipitation": 0,
+     "chance": 0,
+     "icon": "🌨️",
+     "label": "Snow grains"
+    },
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+   },
+   {
+    "id": "haidhausen",
+    "name": "Haidhausen",
+    "lat": 48.13,
+    "lng": 11.6,
+    "temperature": -2.1,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
+    "snowfallNext": 0,
+    "precipitationNext": 0,
+    "today": {
+     "min": -2.4,
+     "max": 0.6,
+     "snowfall": 0,
+     "precipitation": 0,
+     "chance": 0,
+     "icon": "🌨️",
+     "label": "Snow grains"
+    },
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+   },
+   {
+    "id": "bogenhausen",
+    "name": "Bogenhausen",
+    "lat": 48.153,
+    "lng": 11.615,
+    "temperature": -1.8,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
+    "snowfallNext": 0,
+    "precipitationNext": 0,
+    "today": {
+     "min": -2.4,
+     "max": 0.4,
+     "snowfall": 0,
+     "precipitation": 0,
+     "chance": 0,
+     "icon": "🌨️",
+     "label": "Snow grains"
+    },
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+   },
+   {
+    "id": "trudering",
+    "name": "Trudering-Riem",
+    "lat": 48.126,
+    "lng": 11.665,
+    "temperature": -2.4,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
+    "snowfallNext": 0,
+    "precipitationNext": 0,
+    "today": {
+     "min": -2.9,
+     "max": 0,
+     "snowfall": 0,
+     "precipitation": 0,
+     "chance": 0,
+     "icon": "🌨️",
+     "label": "Snow grains"
+    },
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+   },
+   {
+    "id": "milbertshofen",
+    "name": "Milbertshofen",
+    "lat": 48.183,
+    "lng": 11.57,
+    "temperature": -1.5,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
+    "snowfallNext": 0,
+    "precipitationNext": 0,
+    "today": {
+     "min": -1.9,
+     "max": 0.3,
+     "snowfall": 0,
+     "precipitation": 0,
+     "chance": 0,
+     "icon": "🌨️",
+     "label": "Snow grains"
+    },
+    "level": 2,
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+   },
+   {
+    "id": "moosach",
+    "name": "Moosach",
+    "lat": 48.18,
+    "lng": 11.51,
+    "temperature": -1.3,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
+    "snowfallNext": 0,
+    "precipitationNext": 0,
+    "today": {
+     "min": -1.7,
+     "max": 0.3,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -4198,163 +4157,43 @@ globalThis.TransportGapsToday = {
     "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
    },
    {
-    "id": "haidhausen",
-    "name": "Haidhausen",
-    "lat": 48.13,
-    "lng": 11.6,
-    "temperature": -0.7,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
-    "snowfallNext": 0,
-    "precipitationNext": 0,
-    "today": {
-     "min": -0.8,
-     "max": 3.9,
-     "snowfall": 0,
-     "precipitation": 0,
-     "chance": 0,
-     "icon": "🌨️",
-     "label": "Snow grains"
-    },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
-   },
-   {
-    "id": "bogenhausen",
-    "name": "Bogenhausen",
-    "lat": 48.153,
-    "lng": 11.615,
-    "temperature": -1.1,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
-    "snowfallNext": 0,
-    "precipitationNext": 0,
-    "today": {
-     "min": -1.2,
-     "max": 3.9,
-     "snowfall": 0,
-     "precipitation": 0,
-     "chance": 0,
-     "icon": "🧊",
-     "label": "Freezing rain"
-    },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
-   },
-   {
-    "id": "trudering",
-    "name": "Trudering-Riem",
-    "lat": 48.126,
-    "lng": 11.665,
-    "temperature": -0.7,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
-    "snowfallNext": 0,
-    "precipitationNext": 0,
-    "today": {
-     "min": -0.7,
-     "max": 3.4,
-     "snowfall": 0,
-     "precipitation": 0,
-     "chance": 0,
-     "icon": "🌨️",
-     "label": "Snow grains"
-    },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
-   },
-   {
-    "id": "milbertshofen",
-    "name": "Milbertshofen",
-    "lat": 48.183,
-    "lng": 11.57,
-    "temperature": -1.2,
-    "code": 56,
-    "icon": "🧊",
-    "label": "Freezing drizzle",
-    "snowfallNext": 0,
-    "precipitationNext": 0,
-    "today": {
-     "min": -1.3,
-     "max": 3.3,
-     "snowfall": 0,
-     "precipitation": 0,
-     "chance": 0,
-     "icon": "🌨️",
-     "label": "Snow grains"
-    },
-    "level": 3,
-    "kind": "ice",
-    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams."
-   },
-   {
-    "id": "moosach",
-    "name": "Moosach",
-    "lat": 48.18,
-    "lng": 11.51,
-    "temperature": -0.9,
-    "code": 77,
-    "icon": "🌨️",
-    "label": "Snow grains",
-    "snowfallNext": 0,
-    "precipitationNext": 0,
-    "today": {
-     "min": -1,
-     "max": 3.7,
-     "snowfall": 0,
-     "precipitation": 0,
-     "chance": 0,
-     "icon": "🌨️",
-     "label": "Snow grains"
-    },
-    "level": 2,
-    "kind": "snow",
-    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
-   },
-   {
     "id": "freimann",
     "name": "Freimann",
     "lat": 48.203,
     "lng": 11.61,
-    "temperature": -1.5,
-    "code": 77,
-    "icon": "🌨️",
-    "label": "Snow grains",
+    "temperature": -1.8,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -1.6,
-     "max": 3.3,
+     "min": -2,
+     "max": 0.2,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
-     "icon": "🌨️",
-     "label": "Snow grains"
+     "icon": "🌫️",
+     "label": "Freezing fog"
     },
-    "level": 2,
-    "kind": "snow",
-    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
+    "level": 1,
+    "kind": "fog",
+    "advice": "Fog: road traffic slower."
    },
    {
     "id": "hadern",
     "name": "Hadern",
     "lat": 48.115,
     "lng": 11.485,
-    "temperature": -0.1,
-    "code": 51,
-    "icon": "🌦️",
-    "label": "Light drizzle",
+    "temperature": -2,
+    "code": 45,
+    "icon": "🌫️",
+    "label": "Fog",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": -0.3,
-     "max": 3.9,
+     "min": -2.2,
+     "max": 0.9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -4362,20 +4201,20 @@ globalThis.TransportGapsToday = {
      "label": "Snow grains"
     },
     "level": 2,
-    "kind": "ice",
-    "advice": "Wet and freezing: icy patches likely on stops and stairs."
+    "kind": "snow",
+    "advice": "Snow: buses and trams may run slower. Allow ~10 extra minutes."
    }
   ],
   "city": {
    "level": 3,
    "kind": "ice",
    "advice": "Freezing rain: pavements, platforms and roads very slippery. Expect slower buses and trams.",
-   "icon": "🧊",
-   "label": "Freezing drizzle",
-   "temperature": -0.7,
+   "icon": "🌫️",
+   "label": "Fog",
+   "temperature": -1.8,
    "today": {
-    "min": -0.5,
-    "max": 3.9,
+    "min": -2.2,
+    "max": 0.9,
     "snowfall": 0,
     "precipitation": 0,
     "chance": 0,
@@ -4395,7 +4234,6 @@ globalThis.TransportGapsToday = {
     "Trudering-Riem",
     "Milbertshofen",
     "Moosach",
-    "Freimann",
     "Hadern"
    ],
    "wetDistricts": []
@@ -4403,42 +4241,42 @@ globalThis.TransportGapsToday = {
  },
  "alerts": [
   {
-   "id": "dwd-3075947",
+   "id": "dwd-3076553",
    "level": 1,
    "event": "frost",
    "headline": "Official WARNING of FROST",
-   "description": "There is a risk of frost (level 1 of 2).\nMinimum temperature: > -2 °C; local minimum: as clear sky conditions continued > -6 °C",
+   "description": "There is a risk of frost (level 1 of 2).\nMinimum temperature: > -4 °C",
    "instruction": "Hazard(s) to expect: possible frost damage. \nRecommendations for what to do: \nIf necessary, take precautions against frost.",
-   "start": "2026-12-01T16:00:00+00:00",
-   "end": "2026-12-02T09:00:00+00:00",
+   "start": "2026-12-02T16:00:00+00:00",
+   "end": "2026-12-03T09:00:00+00:00",
    "source": {
     "name": "Deutscher Wetterdienst via Bright Sky",
     "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html"
    }
   },
   {
-   "id": "dwd-3075951",
+   "id": "dwd-3077033",
    "level": 1,
    "event": "icy surfaces",
    "headline": "Official WARNING of ICY SURFACES",
-   "description": "There is a slight risk of icy surfaces (level 1 of 4).\n",
+   "description": "There is a risk of icy surfaces (level 1 of 4).\n",
    "instruction": "Hazard(s) to expect: slippery ground. \nRecommendations for what to do: \nAdapt your behaviour in road traffic.",
-   "start": "2026-12-01T16:00:00+00:00",
-   "end": "2026-12-02T09:00:00+00:00",
+   "start": "2026-12-02T16:00:00+00:00",
+   "end": "2026-12-03T09:00:00+00:00",
    "source": {
     "name": "Deutscher Wetterdienst via Bright Sky",
     "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html"
    }
   },
   {
-   "id": "dwd-3076004",
+   "id": "dwd-3077160",
    "level": 1,
    "event": "fog",
    "headline": "Official WARNING of FOG",
    "description": "There is a risk of fog (level 1 of 1).\nVisibility: \u003c 150 m",
    "instruction": "Hazard(s) to expect: severely reduced visibility possible. \nRecommendations for what to do: \nAdapt your driving behaviour to sudden reduced visibility (fog banks).",
-   "start": "2026-12-01T19:12:00+00:00",
-   "end": "2026-12-02T09:00:00+00:00",
+   "start": "2026-12-03T04:00:00+00:00",
+   "end": "2026-12-03T09:00:00+00:00",
    "source": {
     "name": "Deutscher Wetterdienst via Bright Sky",
     "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html"
@@ -4446,36 +4284,36 @@ globalThis.TransportGapsToday = {
   }
  ],
  "network": {
-  "updatedAt": "2026-12-01T23:47:54.806Z",
+  "updatedAt": "2026-12-03T04:55:03.496Z",
   "lines": [
    {
     "label": "U1",
     "mode": "ubahn",
     "status": "ok",
-    "avg": 2.2,
-    "max": 4,
+    "avg": null,
+    "max": 0,
     "cancelled": 0,
-    "seen": 8,
+    "seen": 18,
     "hubs": [
      "Sendlinger Tor",
      "Rotkreuzplatz",
      "Kolumbusplatz"
     ],
-    "worstHub": "Sendlinger Tor",
+    "worstHub": "Rotkreuzplatz",
     "incident": false
    },
    {
     "label": "U2",
     "mode": "ubahn",
     "status": "ok",
-    "avg": null,
+    "avg": 0,
     "max": 0,
     "cancelled": 0,
-    "seen": 16,
+    "seen": 30,
     "hubs": [
      "Sendlinger Tor",
-     "Scheidplatz",
      "Giesing",
+     "Scheidplatz",
      "Innsbrucker Ring",
      "Kolumbusplatz"
     ],
@@ -4486,19 +4324,19 @@ globalThis.TransportGapsToday = {
     "label": "U3",
     "mode": "ubahn",
     "status": "ok",
-    "avg": null,
-    "max": 0,
+    "avg": 0.4,
+    "max": 1,
     "cancelled": 0,
-    "seen": 19,
+    "seen": 29,
     "hubs": [
      "Sendlinger Tor",
      "Marienplatz",
      "Odeonsplatz",
      "Münchner Freiheit",
-     "Moosach",
-     "Scheidplatz"
+     "Scheidplatz",
+     "Moosach"
     ],
-    "worstHub": null,
+    "worstHub": "Odeonsplatz",
     "incident": false
    },
    {
@@ -4508,10 +4346,10 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 7,
+    "seen": 12,
     "hubs": [
-     "Odeonsplatz",
      "Karlsplatz (Stachus)",
+     "Odeonsplatz",
      "Max-Weber-Platz"
     ],
     "worstHub": null,
@@ -4521,28 +4359,28 @@ globalThis.TransportGapsToday = {
     "label": "U5",
     "mode": "ubahn",
     "status": "ok",
-    "avg": 0,
+    "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 14,
+    "seen": 30,
     "hubs": [
-     "Odeonsplatz",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Odeonsplatz",
      "Max-Weber-Platz",
      "Innsbrucker Ring"
     ],
-    "worstHub": "Odeonsplatz",
+    "worstHub": null,
     "incident": false
    },
    {
     "label": "U6",
     "mode": "ubahn",
-    "status": "ok",
-    "avg": 0.3,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 13,
+    "status": "disrupted",
+    "avg": 0,
+    "max": 0,
+    "cancelled": 5,
+    "seen": 27,
     "hubs": [
      "Sendlinger Tor",
      "Marienplatz",
@@ -4550,24 +4388,38 @@ globalThis.TransportGapsToday = {
      "Münchner Freiheit",
      "Harras"
     ],
-    "worstHub": "Münchner Freiheit",
+    "worstHub": "Sendlinger Tor",
+    "incident": false
+   },
+   {
+    "label": "U7",
+    "mode": "ubahn",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Rotkreuzplatz"
+    ],
+    "worstHub": null,
     "incident": false
    },
    {
     "label": "S1",
     "mode": "sbahn",
     "status": "delayed",
-    "avg": 3.8,
-    "max": 6,
+    "avg": 3.4,
+    "max": 8,
     "cancelled": 0,
-    "seen": 12,
+    "seen": 24,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
-     "Moosach",
-     "Laim"
+     "Laim",
+     "Moosach"
     ],
     "worstHub": "Ostbahnhof",
     "incident": false
@@ -4575,9 +4427,9 @@ globalThis.TransportGapsToday = {
    {
     "label": "S2",
     "mode": "sbahn",
-    "status": "disrupted",
-    "avg": 20.5,
-    "max": 21,
+    "status": "delayed",
+    "avg": 4.2,
+    "max": 7,
     "cancelled": 0,
     "seen": 15,
     "hubs": [
@@ -4585,8 +4437,8 @@ globalThis.TransportGapsToday = {
      "Marienplatz",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
-     "Moosach",
-     "Laim"
+     "Laim",
+     "Moosach"
     ],
     "worstHub": "Hauptbahnhof",
     "incident": false
@@ -4594,37 +4446,37 @@ globalThis.TransportGapsToday = {
    {
     "label": "S3",
     "mode": "sbahn",
-    "status": "ok",
-    "avg": 2.5,
+    "status": "disrupted",
+    "avg": 3.2,
     "max": 4,
-    "cancelled": 0,
-    "seen": 13,
+    "cancelled": 2,
+    "seen": 16,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
-     "Pasing",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Pasing",
      "Giesing",
      "Laim"
     ],
-    "worstHub": "Pasing",
+    "worstHub": "Hauptbahnhof",
     "incident": false
    },
    {
     "label": "S4",
     "mode": "sbahn",
-    "status": "ok",
-    "avg": 2.2,
-    "max": 3,
+    "status": "delayed",
+    "avg": 3.3,
+    "max": 6,
     "cancelled": 0,
-    "seen": 9,
+    "seen": 13,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
-     "Pasing",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Pasing",
      "Laim"
     ],
     "worstHub": "Hauptbahnhof",
@@ -4634,16 +4486,16 @@ globalThis.TransportGapsToday = {
     "label": "S5",
     "mode": "sbahn",
     "status": "ok",
-    "avg": 2,
-    "max": 3,
+    "avg": 2.6,
+    "max": 5,
     "cancelled": 0,
-    "seen": 12,
+    "seen": 20,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
-     "Pasing",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Pasing",
      "Giesing",
      "Laim"
     ],
@@ -4653,17 +4505,16 @@ globalThis.TransportGapsToday = {
    {
     "label": "S6",
     "mode": "sbahn",
-    "status": "ok",
-    "avg": 2.5,
-    "max": 3,
+    "status": "delayed",
+    "avg": 3.8,
+    "max": 5,
     "cancelled": 0,
-    "seen": 10,
+    "seen": 12,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
-     "Pasing",
-     "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Pasing",
      "Laim"
     ],
     "worstHub": "Hauptbahnhof",
@@ -4673,11 +4524,12 @@ globalThis.TransportGapsToday = {
     "label": "S7",
     "mode": "sbahn",
     "status": "ok",
-    "avg": null,
+    "avg": 1.5,
     "max": 3,
     "cancelled": 0,
-    "seen": 1,
+    "seen": 5,
     "hubs": [
+     "Hauptbahnhof",
      "Harras"
     ],
     "worstHub": "Harras",
@@ -4686,60 +4538,88 @@ globalThis.TransportGapsToday = {
    {
     "label": "S8",
     "mode": "sbahn",
-    "status": "ok",
-    "avg": 2.3,
-    "max": 3,
+    "status": "delayed",
+    "avg": 3.1,
+    "max": 5,
     "cancelled": 0,
-    "seen": 15,
+    "seen": 13,
     "hubs": [
      "Hauptbahnhof",
      "Marienplatz",
-     "Pasing",
      "Karlsplatz (Stachus)",
      "Ostbahnhof",
+     "Pasing",
      "Laim"
     ],
     "worstHub": "Hauptbahnhof",
     "incident": false
    },
    {
-    "label": "12",
-    "mode": "tram",
+    "label": "S20",
+    "mode": "sbahn",
     "status": "ok",
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 8,
+    "seen": 1,
     "hubs": [
-     "Scheidplatz",
-     "Rotkreuzplatz"
+     "Pasing"
     ],
     "worstHub": null,
     "incident": false
    },
    {
-    "label": "16",
+    "label": "12",
     "mode": "tram",
     "status": "delayed",
-    "avg": 3.5,
+    "avg": 3,
     "max": 4,
     "cancelled": 0,
-    "seen": 4,
+    "seen": 9,
     "hubs": [
-     "Sendlinger Tor",
-     "Karlsplatz (Stachus)"
+     "Rotkreuzplatz",
+     "Scheidplatz"
     ],
-    "worstHub": "Karlsplatz (Stachus)",
+    "worstHub": "Scheidplatz",
     "incident": false
    },
    {
-    "label": "17",
+    "label": "14",
+    "mode": "tram",
+    "status": "ok",
+    "avg": null,
+    "max": 4,
+    "cancelled": 0,
+    "seen": 2,
+    "hubs": [
+     "Pasing"
+    ],
+    "worstHub": "Pasing",
+    "incident": false
+   },
+   {
+    "label": "16",
     "mode": "tram",
     "status": "ok",
     "avg": 1,
     "max": 1,
     "cancelled": 0,
     "seen": 7,
+    "hubs": [
+     "Sendlinger Tor",
+     "Karlsplatz (Stachus)"
+    ],
+    "worstHub": "Sendlinger Tor",
+    "incident": false
+   },
+   {
+    "label": "17",
+    "mode": "tram",
+    "status": "delayed",
+    "avg": 3,
+    "max": 3,
+    "cancelled": 0,
+    "seen": 10,
     "hubs": [
      "Sendlinger Tor",
      "Karlsplatz (Stachus)",
@@ -4752,31 +4632,32 @@ globalThis.TransportGapsToday = {
     "label": "18",
     "mode": "tram",
     "status": "ok",
-    "avg": null,
-    "max": 0,
+    "avg": 1,
+    "max": 1,
     "cancelled": 0,
-    "seen": 11,
+    "seen": 8,
     "hubs": [
      "Sendlinger Tor",
      "Karlsplatz (Stachus)",
      "Giesing"
     ],
-    "worstHub": null,
+    "worstHub": "Sendlinger Tor",
     "incident": false
    },
    {
     "label": "19",
     "mode": "tram",
     "status": "ok",
-    "avg": null,
-    "max": 0,
+    "avg": 1,
+    "max": 1,
     "cancelled": 0,
-    "seen": 5,
+    "seen": 9,
     "hubs": [
      "Karlsplatz (Stachus)",
+     "Pasing",
      "Max-Weber-Platz"
     ],
-    "worstHub": null,
+    "worstHub": "Karlsplatz (Stachus)",
     "incident": false
    },
    {
@@ -4786,9 +4667,10 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 1,
+    "seen": 4,
     "hubs": [
-     "Karlsplatz (Stachus)"
+     "Karlsplatz (Stachus)",
+     "Moosach"
     ],
     "worstHub": null,
     "incident": false
@@ -4798,14 +4680,15 @@ globalThis.TransportGapsToday = {
     "mode": "tram",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 3,
     "cancelled": 0,
-    "seen": 5,
+    "seen": 8,
     "hubs": [
      "Karlsplatz (Stachus)",
-     "Ostbahnhof"
+     "Ostbahnhof",
+     "Max-Weber-Platz"
     ],
-    "worstHub": null,
+    "worstHub": "Karlsplatz (Stachus)",
     "incident": false
    },
    {
@@ -4829,7 +4712,7 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 3,
     "hubs": [
      "Max-Weber-Platz"
     ],
@@ -4843,69 +4726,10 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 4,
+    "seen": 3,
     "hubs": [
      "Sendlinger Tor",
      "Karlsplatz (Stachus)"
-    ],
-    "worstHub": "Karlsplatz (Stachus)",
-    "incident": false
-   },
-   {
-    "label": "N17",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Sendlinger Tor",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "N19",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Pasing",
-     "Ostbahnhof",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "N20",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Moosach"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "N27",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Sendlinger Tor"
     ],
     "worstHub": null,
     "incident": false
@@ -4914,13 +4738,13 @@ globalThis.TransportGapsToday = {
     "label": "51",
     "mode": "bus",
     "status": "ok",
-    "avg": null,
+    "avg": 1,
     "max": 1,
     "cancelled": 0,
-    "seen": 6,
+    "seen": 8,
     "hubs": [
-     "Moosach",
-     "Laim"
+     "Laim",
+     "Moosach"
     ],
     "worstHub": "Laim",
     "incident": false
@@ -4932,7 +4756,7 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 1,
     "hubs": [
      "Sendlinger Tor"
     ],
@@ -4942,34 +4766,34 @@ globalThis.TransportGapsToday = {
    {
     "label": "53",
     "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
+    "status": "delayed",
+    "avg": 3,
+    "max": 5,
     "cancelled": 0,
-    "seen": 10,
+    "seen": 14,
     "hubs": [
      "Münchner Freiheit",
      "Harras",
      "Rotkreuzplatz"
     ],
-    "worstHub": null,
+    "worstHub": "Rotkreuzplatz",
     "incident": false
    },
    {
     "label": "54",
     "mode": "bus",
-    "status": "ok",
-    "avg": 1,
-    "max": 1,
+    "status": "delayed",
+    "avg": 5.4,
+    "max": 20,
     "cancelled": 0,
-    "seen": 14,
+    "seen": 15,
     "hubs": [
      "Ostbahnhof",
      "Münchner Freiheit",
      "Harras",
      "Giesing"
     ],
-    "worstHub": "Ostbahnhof",
+    "worstHub": "Giesing",
     "incident": false
    },
    {
@@ -4993,7 +4817,7 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 4,
+    "seen": 3,
     "hubs": [
      "Pasing"
     ],
@@ -5005,53 +4829,53 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 1,
     "cancelled": 0,
-    "seen": 4,
+    "seen": 3,
     "hubs": [
      "Pasing"
     ],
-    "worstHub": null,
+    "worstHub": "Pasing",
     "incident": false
    },
    {
     "label": "58",
     "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
+    "status": "disrupted",
+    "avg": 14,
+    "max": 14,
     "cancelled": 0,
     "seen": 4,
     "hubs": [
      "Ostbahnhof",
      "Kolumbusplatz"
     ],
-    "worstHub": null,
+    "worstHub": "Ostbahnhof",
     "incident": false
    },
    {
     "label": "59",
     "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
+    "status": "delayed",
+    "avg": 4,
+    "max": 10,
     "cancelled": 0,
-    "seen": 5,
+    "seen": 7,
     "hubs": [
      "Münchner Freiheit",
      "Giesing"
     ],
-    "worstHub": null,
+    "worstHub": "Münchner Freiheit",
     "incident": false
    },
    {
     "label": "62",
     "mode": "bus",
     "status": "ok",
-    "avg": null,
-    "max": 1,
+    "avg": 2,
+    "max": 2,
     "cancelled": 0,
-    "seen": 7,
+    "seen": 8,
     "hubs": [
      "Sendlinger Tor",
      "Ostbahnhof",
@@ -5065,13 +4889,13 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 8,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 4,
     "hubs": [
      "Rotkreuzplatz"
     ],
-    "worstHub": null,
+    "worstHub": "Rotkreuzplatz",
     "incident": false
    },
    {
@@ -5079,13 +4903,13 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 5,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 1,
     "hubs": [
      "Ostbahnhof"
     ],
-    "worstHub": null,
+    "worstHub": "Ostbahnhof",
     "incident": false
    },
    {
@@ -5093,11 +4917,28 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
+    "max": 1,
+    "cancelled": 0,
+    "seen": 5,
+    "hubs": [
+     "Ostbahnhof",
+     "Odeonsplatz"
+    ],
+    "worstHub": "Odeonsplatz",
+    "incident": false
+   },
+   {
+    "label": "130",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 3,
+    "seen": 9,
     "hubs": [
-     "Odeonsplatz"
+     "Pasing",
+     "Harras",
+     "Laim"
     ],
     "worstHub": null,
     "incident": false
@@ -5109,7 +4950,7 @@ globalThis.TransportGapsToday = {
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 4,
+    "seen": 2,
     "hubs": [
      "Harras"
     ],
@@ -5135,13 +4976,13 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 1,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 4,
     "hubs": [
      "Giesing"
     ],
-    "worstHub": null,
+    "worstHub": "Giesing",
     "incident": false
    },
    {
@@ -5149,17 +4990,17 @@ globalThis.TransportGapsToday = {
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 1,
+    "max": 0,
     "cancelled": 0,
-    "seen": 3,
+    "seen": 2,
     "hubs": [
      "Scheidplatz"
     ],
-    "worstHub": "Scheidplatz",
+    "worstHub": null,
     "incident": false
    },
    {
-    "label": "142",
+    "label": "141",
     "mode": "bus",
     "status": "ok",
     "avg": null,
@@ -5167,22 +5008,51 @@ globalThis.TransportGapsToday = {
     "cancelled": 0,
     "seen": 4,
     "hubs": [
-     "Münchner Freiheit",
      "Scheidplatz"
     ],
     "worstHub": null,
     "incident": false
    },
    {
-    "label": "145",
+    "label": "142",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 1,
+    "cancelled": 0,
+    "seen": 6,
+    "hubs": [
+     "Münchner Freiheit",
+     "Scheidplatz"
+    ],
+    "worstHub": "Münchner Freiheit",
+    "incident": false
+   },
+   {
+    "label": "144",
     "mode": "bus",
     "status": "ok",
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 1,
+    "seen": 5,
     "hubs": [
-     "Ostbahnhof"
+     "Rotkreuzplatz",
+     "Scheidplatz"
+    ],
+    "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "153",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 2,
+    "hubs": [
+     "Odeonsplatz"
     ],
     "worstHub": null,
     "incident": false
@@ -5202,17 +5072,45 @@ globalThis.TransportGapsToday = {
     "incident": false
    },
    {
-    "label": "160",
+    "label": "157",
     "mode": "bus",
     "status": "ok",
     "avg": null,
     "max": 0,
     "cancelled": 0,
-    "seen": 2,
+    "seen": 1,
+    "hubs": [
+     "Harras"
+    ],
+    "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "159",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
     "hubs": [
      "Pasing"
     ],
     "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "160",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 1,
+    "cancelled": 0,
+    "seen": 3,
+    "hubs": [
+     "Pasing"
+    ],
+    "worstHub": "Pasing",
     "incident": false
    },
    {
@@ -5231,17 +5129,31 @@ globalThis.TransportGapsToday = {
     "incident": false
    },
    {
+    "label": "163",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 7,
+    "cancelled": 0,
+    "seen": 2,
+    "hubs": [
+     "Moosach"
+    ],
+    "worstHub": "Moosach",
+    "incident": false
+   },
+   {
     "label": "168",
     "mode": "bus",
     "status": "ok",
     "avg": null,
-    "max": 0,
+    "max": 3,
     "cancelled": 0,
-    "seen": 5,
+    "seen": 6,
     "hubs": [
      "Laim"
     ],
-    "worstHub": null,
+    "worstHub": "Laim",
     "incident": false
    },
    {
@@ -5271,30 +5183,115 @@ globalThis.TransportGapsToday = {
     ],
     "worstHub": null,
     "incident": false
+   },
+   {
+    "label": "X30",
+    "mode": "bus",
+    "status": "ok",
+    "avg": 1,
+    "max": 1,
+    "cancelled": 0,
+    "seen": 6,
+    "hubs": [
+     "Ostbahnhof",
+     "Harras"
+    ],
+    "worstHub": "Ostbahnhof",
+    "incident": false
+   },
+   {
+    "label": "X35",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 9,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Moosach"
+    ],
+    "worstHub": "Moosach",
+    "incident": false
+   },
+   {
+    "label": "X80",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Moosach"
+    ],
+    "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "X200",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Ostbahnhof"
+    ],
+    "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "X730",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Pasing"
+    ],
+    "worstHub": null,
+    "incident": false
+   },
+   {
+    "label": "X732",
+    "mode": "bus",
+    "status": "ok",
+    "avg": null,
+    "max": 0,
+    "cancelled": 0,
+    "seen": 1,
+    "hubs": [
+     "Pasing"
+    ],
+    "worstHub": null,
+    "incident": false
    }
   ],
   "hubs": [
-   {
-    "id": "de:09162:100",
-    "name": "Hauptbahnhof",
-    "lat": 48.140291,
-    "lng": 11.559602,
-    "ok": true,
-    "n": 16,
-    "avg": 5.5,
-    "max": 21,
-    "cancelled": 0
-   },
    {
     "id": "de:09162:50",
     "name": "Sendlinger Tor",
     "lat": 48.133444,
     "lng": 11.566681,
     "ok": true,
-    "n": 29,
-    "avg": 1.4,
-    "max": 4,
-    "cancelled": 0
+    "n": 30,
+    "avg": 1,
+    "max": 3,
+    "cancelled": 1
+   },
+   {
+    "id": "de:09162:100",
+    "name": "Hauptbahnhof",
+    "lat": 48.140291,
+    "lng": 11.559602,
+    "ok": true,
+    "n": 30,
+    "avg": 3.6,
+    "max": 7,
+    "cancelled": 1
    },
    {
     "id": "de:09162:2",
@@ -5302,32 +5299,10 @@ globalThis.TransportGapsToday = {
     "lat": 48.137245,
     "lng": 11.575421,
     "ok": true,
-    "n": 22,
-    "avg": 4.8,
-    "max": 21,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:10",
-    "name": "Pasing",
-    "lat": 48.149144,
-    "lng": 11.460697,
-    "ok": true,
-    "n": 22,
-    "avg": 2.1,
-    "max": 4,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:60",
-    "name": "Odeonsplatz",
-    "lat": 48.142682,
-    "lng": 11.577487,
-    "ok": true,
-    "n": 17,
-    "avg": 0,
-    "max": 0,
-    "cancelled": 0
+    "n": 30,
+    "avg": 3.3,
+    "max": 7,
+    "cancelled": 1
    },
    {
     "id": "de:09162:1",
@@ -5336,8 +5311,8 @@ globalThis.TransportGapsToday = {
     "lng": 11.566133,
     "ok": true,
     "n": 30,
-    "avg": 5,
-    "max": 21,
+    "avg": 3.2,
+    "max": 7,
     "cancelled": 0
    },
    {
@@ -5347,20 +5322,31 @@ globalThis.TransportGapsToday = {
     "lng": 11.604545,
     "ok": true,
     "n": 30,
-    "avg": 5.2,
-    "max": 20,
+    "avg": 4.4,
+    "max": 14,
     "cancelled": 0
    },
    {
-    "id": "de:09162:580",
-    "name": "Max-Weber-Platz",
-    "lat": 48.135693,
-    "lng": 11.598355,
+    "id": "de:09162:60",
+    "name": "Odeonsplatz",
+    "lat": 48.142682,
+    "lng": 11.577487,
     "ok": true,
-    "n": 17,
+    "n": 30,
     "avg": 0.5,
     "max": 1,
-    "cancelled": 0
+    "cancelled": 1
+   },
+   {
+    "id": "de:09162:10",
+    "name": "Pasing",
+    "lat": 48.149144,
+    "lng": 11.460697,
+    "ok": true,
+    "n": 30,
+    "avg": 2.5,
+    "max": 5,
+    "cancelled": 1
    },
    {
     "id": "de:09162:500",
@@ -5368,20 +5354,42 @@ globalThis.TransportGapsToday = {
     "lat": 48.161962,
     "lng": 11.586497,
     "ok": true,
-    "n": 20,
-    "avg": 0.5,
-    "max": 1,
+    "n": 29,
+    "avg": 1.9,
+    "max": 10,
+    "cancelled": 1
+   },
+   {
+    "id": "de:09162:1130",
+    "name": "Harras",
+    "lat": 48.116895,
+    "lng": 11.536668,
+    "ok": true,
+    "n": 30,
+    "avg": 2.1,
+    "max": 10,
+    "cancelled": 1
+   },
+   {
+    "id": "de:09162:1110",
+    "name": "Giesing",
+    "lat": 48.110861,
+    "lng": 11.595247,
+    "ok": true,
+    "n": 30,
+    "avg": 2.6,
+    "max": 20,
     "cancelled": 0
    },
    {
-    "id": "de:09162:300",
-    "name": "Moosach",
-    "lat": 48.180792,
-    "lng": 11.507643,
+    "id": "de:09162:190",
+    "name": "Rotkreuzplatz",
+    "lat": 48.153423,
+    "lng": 11.53312,
     "ok": true,
-    "n": 14,
-    "avg": 11.5,
-    "max": 20,
+    "n": 28,
+    "avg": 3.4,
+    "max": 8,
     "cancelled": 0
    },
    {
@@ -5390,29 +5398,18 @@ globalThis.TransportGapsToday = {
     "lat": 48.171537,
     "lng": 11.572933,
     "ok": true,
-    "n": 15,
-    "avg": 1,
-    "max": 1,
+    "n": 27,
+    "avg": 1.3,
+    "max": 4,
     "cancelled": 0
    },
    {
-    "id": "de:09162:1130",
-    "name": "Harras",
-    "lat": 48.116895,
-    "lng": 11.536668,
+    "id": "de:09162:580",
+    "name": "Max-Weber-Platz",
+    "lat": 48.135693,
+    "lng": 11.598355,
     "ok": true,
-    "n": 21,
-    "avg": 1.7,
-    "max": 3,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:1110",
-    "name": "Giesing",
-    "lat": 48.110861,
-    "lng": 11.595247,
-    "ok": true,
-    "n": 20,
+    "n": 30,
     "avg": 1,
     "max": 1,
     "cancelled": 0
@@ -5423,20 +5420,9 @@ globalThis.TransportGapsToday = {
     "lat": 48.120415,
     "lng": 11.619196,
     "ok": true,
-    "n": 4,
+    "n": 19,
     "avg": 0,
     "max": 0,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:190",
-    "name": "Rotkreuzplatz",
-    "lat": 48.153423,
-    "lng": 11.53312,
-    "ok": true,
-    "n": 16,
-    "avg": 2.5,
-    "max": 4,
     "cancelled": 0
    },
    {
@@ -5445,9 +5431,9 @@ globalThis.TransportGapsToday = {
     "lat": 48.119323,
     "lng": 11.576742,
     "ok": true,
-    "n": 8,
-    "avg": 1,
-    "max": 1,
+    "n": 19,
+    "avg": 4.7,
+    "max": 14,
     "cancelled": 0
    },
    {
@@ -5456,9 +5442,20 @@ globalThis.TransportGapsToday = {
     "lat": 48.143905,
     "lng": 11.50326,
     "ok": true,
-    "n": 21,
-    "avg": 6.2,
-    "max": 21,
+    "n": 30,
+    "avg": 2.9,
+    "max": 5,
+    "cancelled": 0
+   },
+   {
+    "id": "de:09162:300",
+    "name": "Moosach",
+    "lat": 48.180792,
+    "lng": 11.507643,
+    "ok": true,
+    "n": 28,
+    "avg": 4.5,
+    "max": 9,
     "cancelled": 0
    }
   ],
@@ -5466,22 +5463,23 @@ globalThis.TransportGapsToday = {
   "hubsTotal": 17
  },
  "roads": {
-  "snapshotDay": "2026-12-02",
-  "fetchedAt": "2026-12-01T23:47:53.153Z",
-  "totalRecords": 5387,
-  "activeWorks": 2522,
-  "onRoadToday": 905
+  "snapshotDay": "2026-12-03",
+  "fetchedAt": "2026-12-03T04:55:01.681Z",
+  "totalRecords": 5395,
+  "activeWorks": 2551,
+  "onRoadToday": 919
  },
  "counts": {
   "disruptions": 2,
   "strikes": 2,
-  "works": 72,
+  "works": 68,
   "events": 3,
+  "news": 1,
   "weather": 3
  },
  "sources": [
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "events",
    "name": "Team-curated events (data/events.json)",
    "kind": "curated",
@@ -5490,17 +5488,17 @@ globalThis.TransportGapsToday = {
    "url": "https://github.com/evanjw2/Transport-gaps-map/blob/main/data/events.json"
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "mvg",
    "name": "MVG service notices",
    "kind": "live",
    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html",
-   "note": "0 live incidents · 34 placed on the map · 0 stops not served · 2 with ways around · Headlines, lines and times only. Reuse permission still to be confirmed with MVG.",
+   "note": "0 live incidents · 30 placed on the map · 0 stops not served · 1 with ways around · Headlines, lines and times only. Reuse permission still to be confirmed with MVG.",
    "status": "ok",
-   "count": 57
+   "count": 53
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "weather",
    "name": "Open-Meteo weather (14 districts)",
    "kind": "live",
@@ -5508,10 +5506,10 @@ globalThis.TransportGapsToday = {
    "license": "CC BY 4.0",
    "status": "ok",
    "count": 14,
-   "note": "🧊 Freezing drizzle, -0.7°C"
+   "note": "🌫️ Fog, -1.8°C"
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "dwd",
    "name": "DWD official weather warnings (via Bright Sky)",
    "kind": "official",
@@ -5521,35 +5519,35 @@ globalThis.TransportGapsToday = {
    "count": 3
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "news-tz",
    "name": "tz.de München (headlines)",
    "kind": "lead",
    "url": "https://www.tz.de/muenchen/rssfeed.rdf",
    "note": "Headline + link only; never treated as confirmed.",
    "status": "ok",
-   "count": 0
+   "count": 1
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "roads",
    "name": "Munich roadworks (Mobilitätsreferat open data)",
    "kind": "official",
    "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata",
    "license": "dl-de/by-2-0",
    "status": "ok",
-   "count": 905,
-   "note": "2522 works active today, 905 affect the road · records from 2026-12-02"
+   "count": 919,
+   "note": "2551 works active today, 919 affect the road · records from 2026-12-03"
   },
   {
-   "fetchedAt": "2026-12-01T23:47:43.296Z",
+   "fetchedAt": "2026-12-03T04:54:55.039Z",
    "id": "departures",
    "name": "MVG live departures (17 hubs)",
    "kind": "live",
    "url": "https://www.mvg.de/",
-   "note": "17/17 hubs · delayed/disrupted: S1, S2, 16",
+   "note": "17/17 hubs · delayed/disrupted: U6, S1, S2, S3, S4, S6, S8, 12",
    "status": "ok",
-   "count": 53
+   "count": 64
   }
  ],
  "problems": [],
