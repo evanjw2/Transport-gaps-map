@@ -2,7 +2,7 @@
 globalThis.TransportGapsToday = {
  "schema": 1,
  "city": "Munich",
- "generatedAt": "2026-12-16T09:02:27.512Z",
+ "generatedAt": "2026-12-16T15:56:25.337Z",
  "localDay": "2026-12-16",
  "timeZone": "Europe/Berlin",
  "overall": {
@@ -48,32 +48,24 @@ globalThis.TransportGapsToday = {
     "precision": "approximate"
    },
    "related": [
-    "road-m5cdxp",
+    "road-60vxse",
     "event-demo-march-odeonsplatz",
     "event-christkindlmarkt-marienplatz-2026"
    ],
    "includesExamples": true
   },
   {
-   "id": "hu-event-demo-lift-sendlinger-tor",
-   "level": 2,
-   "icon": "📍",
-   "title": "Sendlinger Tor: allow extra time",
+   "id": "hu-weather",
+   "level": 1,
+   "icon": "⛅",
+   "title": "Icy conditions: careful on stairs and platforms",
    "why": [
-    "♿ Lift out of service at Sendlinger Tor (example)",
-    "🦺 1 roadworks/planned works nearby"
+    "⛅ Fog: road traffic slower.",
+    "⚠️ DWD: Official WARNING of FROST"
    ],
-   "where": "Sendlinger Tor",
-   "location": {
-    "lat": 48.1334,
-    "lng": 11.5668,
-    "precision": "approximate"
-   },
-   "related": [
-    "mvg-g497o0",
-    "event-demo-lift-sendlinger-tor"
-   ],
-   "includesExamples": true
+   "where": "City-wide",
+   "location": null,
+   "related": []
   },
   {
    "id": "hu-event-demo-warning-strike",
@@ -190,145 +182,7 @@ globalThis.TransportGapsToday = {
    ]
   },
   {
-   "id": "mvg-1phx04u",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus N40/N41: closure",
-   "original": "Aberlestraße \u003c> Poccistraße: Umleitung wegen Neubau der Eisenbahnbrücke in der Lindwurmstraße",
-   "details": "Wegen des Abbruchs und Neubaus der Eisenbahnbrücke in der Lindwurmstraße werden die Nachtlinien N40 > Kieferngarten und N41 > Feldmoching Bf. bis vsl. Mitte August 2028 zwischen Aberlestraße und Poccistraße umgeleitet. Die (H) Aberlestraße ist während der gesamten Bauzeit in die Bavariastraße verlegt. Während der Vollsperrung von Dienstag, 21. Oktober bis vsl. Freitag, 19. Dezember 2025 werden die Busse in beiden…",
-   "place": "Aberlestraße · Poccistraße",
-   "lines": [
-    {
-     "label": "N40",
-     "mode": "bus"
-    },
-    {
-     "label": "N41",
-     "mode": "bus"
-    }
-   ],
-   "start": "2025-10-30T23:01:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.122346,
-    "lng": 11.544573,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.122346,
-     11.544573,
-     "Aberlestraße"
-    ],
-    [
-     48.125212,
-     11.549828,
-     "Poccistraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1131",
-     "name": "Aberlestraße",
-     "lat": 48.122346,
-     "lng": 11.544573,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:30",
-     "name": "Poccistraße",
-     "lat": 48.125212,
-     "lng": 11.549828,
-     "role": "end"
-    }
-   ],
-   "segments": [
-    "Affected section: Aberlestraße ↔ Poccistraße"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": [
-    {
-     "type": "switch",
-     "from": "Poccistraße",
-     "to": {
-      "id": "de:09162:30",
-      "name": "Poccistraße",
-      "lat": 48.125212,
-      "lng": 11.549828
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "U3",
-       "mode": "ubahn"
-      },
-      {
-       "label": "U6",
-       "mode": "ubahn"
-      },
-      {
-       "label": "62",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Poccistraße, other lines still stop: U3, U6, Bus 62"
-    },
-    {
-     "type": "switch",
-     "from": "Aberlestraße",
-     "to": {
-      "id": "de:09162:1131",
-      "name": "Aberlestraße",
-      "lat": 48.122346,
-      "lng": 11.544573
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "132",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Aberlestraße, other lines still stop: Bus 132"
-    },
-    {
-     "type": "walk",
-     "from": "Aberlestraße",
-     "to": {
-      "id": "de:09162:1103",
-      "name": "Sendlinger Kirche",
-      "lat": 48.12198,
-      "lng": 11.541151
-     },
-     "minutes": 4,
-     "lines": [
-      {
-       "label": "53",
-       "mode": "bus"
-      },
-      {
-       "label": "133",
-       "mode": "bus"
-      },
-      {
-       "label": "153",
-       "mode": "bus"
-      }
-     ],
-     "text": "From Aberlestraße, walk ~4 min to Sendlinger Kirche: Bus 53, Bus 133, Bus 153"
-    }
-   ]
-  },
-  {
-   "id": "road-isw10f",
+   "id": "road-1ib2c77",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -358,7 +212,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-iiwfbg",
+   "id": "road-1i12qi8",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -388,7 +242,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1ev8g1g",
+   "id": "road-1dqowny",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -418,7 +272,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-nsikhz",
+   "id": "road-1i0wfia",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -448,101 +302,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "mvg-1d8tl04",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 160: diverted",
-   "original": "Umleitung wegen Bauarbeiten für die Tram Westtangente im Bereich Waldfriedhof",
-   "details": "Wegen Bauarbeiten für die Tram Westtangente im Bereich Waldfriedhof werden die Buslinien 160 und 268 > Waldfriedhof bis auf Weiteres zwischen Kornwegerstraße und Waldfriedhof über den U-Bahnhof Holzapfelkreuth umgeleitet. Die (H) Kornwegerstraße ist in die Kornwegerstraße (nördlich der Einmündung Würmtalstraße) verlegt. An der (H) Waldfriedhof wird eine Ersatzhaltestelle vor Würmtalstraße 2-4 bedient.",
-   "place": "Kornwegerstraße",
-   "lines": [
-    {
-     "label": "160",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-08-19T23:00:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.112091,
-    "lng": 11.494762,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.112091,
-     11.494762,
-     "Kornwegerstraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1502",
-     "name": "Kornwegerstraße",
-     "lat": 48.112091,
-     "lng": 11.494762,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": [
-    {
-     "type": "switch",
-     "from": "Kornwegerstraße",
-     "to": {
-      "id": "de:09162:1502",
-      "name": "Kornwegerstraße",
-      "lat": 48.112091,
-      "lng": 11.494762
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "54",
-       "mode": "bus"
-      },
-      {
-       "label": "64",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Kornwegerstraße, other lines still stop: Bus 54, Bus 64"
-    },
-    {
-     "type": "walk",
-     "from": "Kornwegerstraße",
-     "to": {
-      "id": "de:09162:1402",
-      "name": "Aurikelstraße",
-      "lat": 48.10818,
-      "lng": 11.491007
-     },
-     "minutes": 8,
-     "lines": [
-      {
-       "label": "54",
-       "mode": "bus"
-      },
-      {
-       "label": "64",
-       "mode": "bus"
-      }
-     ],
-     "text": "From Kornwegerstraße, walk ~8 min to Aurikelstraße: Bus 54, Bus 64"
-    }
-   ]
-  },
-  {
-   "id": "road-1qhpfcr",
+   "id": "road-tkxxcc",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -572,7 +332,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-8t0fvq",
+   "id": "road-3i9h81",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -602,7 +362,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1eutmfs",
+   "id": "road-1gjucav",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -632,7 +392,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1a8569b",
+   "id": "road-1e66hrv",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -662,7 +422,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1bm36q6",
+   "id": "road-1dcau6x",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -692,7 +452,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1as4dn9",
+   "id": "road-1dm7adx",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -722,7 +482,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-19y5kkc",
+   "id": "road-1dw6w2w",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -752,7 +512,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1s5u6jf",
+   "id": "road-1xvh9hh",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -782,7 +542,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "road-1rvukug",
+   "id": "road-1y5gv6g",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -812,131 +572,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "mvg-efvn9h",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 54: stops or trips cancelled",
-   "original": "Fahrplanwechsel: Neuer Linienweg bis/ab Harras, neue Buslinie 64 zum Lorettoplatz",
-   "details": "Die Buslinie 54 fährt zwischen Münchner Freiheit, Herkomerplatz, Ostbahnhof, Giesing Bf., Candidplatz, Brudermühlstraße und Harras. Der weitere Linienweg via Partnachplatz, Luise-Kiesselbach-Platz und Waldfriedhof zum Lorettoplatz wird von der neuen Buslinie 64 übernommen. In Fahrtrichtung Harras werden die (H) St. Achaz und Johann-Clanze-Straße neu bedient, im Gegenzug entfallen die (H) Sylvensteinstraße und Am…",
-   "place": "Bus 54 (line-wide)",
-   "lines": [
-    {
-     "label": "54",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1gxgjw4",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 64/100/101: service interrupted",
-   "original": "Fahrplanwechsel: Cityring wird aufgelöst, Ersatz durch neue Buslinien 64, 100 und 101",
-   "details": "Die Buslinien 58 und 68 (Cityring) werden zum Fahrplanwechsel eingestellt. Ihr Linienweg wird von den Buslinien 64, 100 und 101 übernommen: Bus 64: Arabellapark - Ostbahnhof - Silberhornstr. - Candidplatz - Brudermühlstr. - Harras - Luise-Kiesselbach-Platz - Waldfriedhof - Lorettoplatz Bus 100: Silberhornstr. - Goetheplatz - Hauptbahnhof Nord/Süd - Pinakotheken/Pinakothek der Moderne - Odeonsplatz -…",
-   "place": "Bus 64/100/101 (line-wide)",
-   "lines": [
-    {
-     "label": "64",
-     "mode": "bus"
-    },
-    {
-     "label": "100",
-     "mode": "bus"
-    },
-    {
-     "label": "101",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-alrpnz",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 150: stops or trips cancelled",
-   "original": "Fahrplanwechsel: Geänderter Takt und alle Fahrten bis/ab Bremer Str.",
-   "details": "Die Buslinie 150 beginnt bzw. endet künftig mit allen Fahrten an der (H) Bremer Straße. Der bisherige Linienwechsel am Frankfurter Ring zur Buslinie 179 entfällt. Von ca. 9:00 bis 15:00 Uhr fährt die Buslinie 150 im 20-Minuten-Takt. Vor 9:00 Uhr sowie nach 15:00 Uhr fahren die Busse wie bisher alle 10 Minuten. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 150 (line-wide)",
-   "lines": [
-    {
-     "label": "150",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [
-    "Expected to last until about 15:00."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1mo217e",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 172: service interrupted",
-   "original": "Fahrplanwechsel: Geänderte Bedienung des Gewerbegebiets am Olschewskibogen",
-   "details": "Die Buslinie 179 wird zum Fahrplanwechsel eingestellt. Das Gewerbegebiet am Olschewskibogen wird künftig von einzelnen Fahrten der Buslinie 172 bedient. Morgens vom U-Bf. Am Hart zum Olschewskibogen von 7:01 bis 8:21 Uhr alle 20 Minuten. Nachmittags vom Olschewskibogen zum U-Bf. Am Hart von 13:08 bis 16:48 Uhr alle 20 Minuten. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 172 (line-wide)",
-   "lines": [
-    {
-     "label": "172",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [
-    "Expected to last until about 08:21."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "road-s6tlvj",
+   "id": "road-1f581qf",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -966,59 +602,7 @@ globalThis.TransportGapsToday = {
    }
   },
   {
-   "id": "mvg-70gbg1",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "S2: replacement buses",
-   "original": "Ersatzverkehr zwischen Markt Schwaben und Erding (Nacht 16./17.12.2026)",
-   "details": "Auf Grund eines Trafo-Transports kommt es in der Nacht von Mittwoch, 16.12.2026, auf Donnerstag, 17.12.2026, von 23:50 Uhr bis 03:30 Uhr zu Einschränkungen auf der S2 zwischen Markt Schwaben und Erding. Der S-Bahn-Verkehr entfällt in diesem Abschnitt; zwischen Markt Schwaben und Erding besteht Ersatzverkehr mit Bussen.",
-   "place": "Markt Schwaben",
-   "lines": [
-    {
-     "label": "S2",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-12-04T15:44:00.000Z",
-   "end": "2026-12-17T02:30:00.000Z",
-   "location": {
-    "lat": 48.192806,
-    "lng": 11.861876,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.192806,
-     11.861876,
-     "Markt Schwaben"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09175:3970",
-     "name": "Markt Schwaben",
-     "lat": 48.192806,
-     "lng": 11.861876,
-     "role": "end"
-    }
-   ],
-   "segments": [
-    "Affected section: Markt Schwaben ↔ Erding"
-   ],
-   "operatorAdvice": [
-    "Replacement buses (SEV) cover the affected section.",
-    "Expected to last until about 03:30."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": []
-  },
-  {
-   "id": "road-m5cdxp",
+   "id": "road-60vxse",
    "cause": "roadworks",
    "status": "official",
    "severity": 2,
@@ -1046,309 +630,6 @@ globalThis.TransportGapsToday = {
     "name": "Landeshauptstadt München · Mobilitätsreferat (dl-de/by-2-0)",
     "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata"
    }
-  },
-  {
-   "id": "mvg-ergsr5",
-   "cause": "works",
-   "status": "official",
-   "severity": 2,
-   "title": "Bus 170/171: diverted",
-   "original": "Hasenbergl Süd \u003c> Caracciolastraße: Umleitung wegen Fernwärmebauarbeiten in der Weitlstraße",
-   "details": "Wegen Fernwärmebauarbeiten in der Weitlstraße werden die Buslinien 170 und 171 von Freitag, 18. September bis vsl. Freitag, 18. Dezember 2026 zwischen Hasenbergl Süd und Caracciolastraße umgeleitet. Die (H) Ittlingerstraße ist in beiden Richtungen in die Caracciolastraße (östlich der Einmündung Heimperth- bzw. Ittlingerstraße) verlegt, die (H) Weitlstraße entfällt.",
-   "place": "Hasenbergl Süd · Caracciolastraße",
-   "lines": [
-    {
-     "label": "170",
-     "mode": "bus"
-    },
-    {
-     "label": "171",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-12-15T17:00:00.000Z",
-   "end": "2026-12-18T22:59:00.000Z",
-   "location": {
-    "lat": 48.208254,
-    "lng": 11.552397,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.208254,
-     11.552397,
-     "Hasenbergl Süd"
-    ],
-    [
-     48.207194,
-     11.563276,
-     "Caracciolastraße"
-    ],
-    [
-     48.208343,
-     11.555784,
-     "Ittlingerstraße"
-    ],
-    [
-     48.208523,
-     11.563033,
-     "Weitlstraße"
-    ],
-    [
-     48.207122,
-     11.560249,
-     "Hasenberglstraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:356",
-     "name": "Hasenbergl Süd",
-     "lat": 48.208254,
-     "lng": 11.552397,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:792",
-     "name": "Caracciolastraße",
-     "lat": 48.207194,
-     "lng": 11.563276,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:357",
-     "name": "Ittlingerstraße",
-     "lat": 48.208343,
-     "lng": 11.555784,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:405",
-     "name": "Weitlstraße",
-     "lat": 48.208523,
-     "lng": 11.563033,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:358",
-     "name": "Hasenberglstraße",
-     "lat": 48.207122,
-     "lng": 11.560249,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Hasenbergl Süd ↔ Caracciolastraße"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": [
-    {
-     "type": "switch",
-     "from": "Hasenbergl Süd",
-     "to": {
-      "id": "de:09162:356",
-      "name": "Hasenbergl Süd",
-      "lat": 48.208254,
-      "lng": 11.552397
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "60",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Hasenbergl Süd, other lines still stop: Bus 60"
-    },
-    {
-     "type": "switch",
-     "from": "Caracciolastraße",
-     "to": {
-      "id": "de:09162:792",
-      "name": "Caracciolastraße",
-      "lat": 48.207194,
-      "lng": 11.563276
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "141",
-       "mode": "bus"
-      },
-      {
-       "label": "172",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Caracciolastraße, other lines still stop: Bus 141, Bus 172"
-    }
-   ]
-  },
-  {
-   "id": "mvg-1qh1vxz",
-   "cause": "works",
-   "status": "live",
-   "severity": 2,
-   "title": "Tram 19/21: diverted",
-   "original": "Umleitung wegen eines Fahrzeugs im Hochgleis",
-   "details": "Liebe Fahrgäste, wegen eines Fahrzeugs im Hochgleis im Bereich Marienplatz (Theatinerstraße) kommt es auf den Linien 19 und 21 derzeit zu Beeinträchtigungen. Die Linie 19 in Richtung St.-Veit-Straße wird zwischen Hauptbahnhof Süd und Maxmonument umgeleitet. Die Linie 21 in Richtung Berg am Laim Bf. wird zwischen Hauptbahnhof Nord und Maxmonument umgeleitet. Die Umleitung verläuft über die Haltestellen Karlsplatz…",
-   "place": "Hauptbahnhof Süd · Maxmonument",
-   "lines": [
-    {
-     "label": "19",
-     "mode": "tram"
-    },
-    {
-     "label": "21",
-     "mode": "tram"
-    }
-   ],
-   "start": "2026-12-16T08:56:00.000Z",
-   "end": "2026-12-16T09:56:00.000Z",
-   "location": {
-    "lat": 48.139259,
-    "lng": 11.559126,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.139259,
-     11.559126,
-     "Hauptbahnhof Süd"
-    ],
-    [
-     48.137569,
-     11.588079,
-     "Maxmonument"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:5000",
-     "name": "Hauptbahnhof Süd",
-     "lat": 48.139259,
-     "lng": 11.559126,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:19",
-     "name": "Maxmonument",
-     "lat": 48.137569,
-     "lng": 11.588079,
-     "role": "end"
-    }
-   ],
-   "segments": [
-    "Affected section: Hauptbahnhof Süd ↔ Maxmonument"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped.",
-    "Expected to last until about 11:00."
-   ],
-   "advice": "Check live departures in the MVG app before you leave.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   },
-   "alternatives": [
-    {
-     "type": "switch",
-     "from": "Hauptbahnhof Süd",
-     "to": {
-      "id": "de:09162:5000",
-      "name": "Hauptbahnhof Süd",
-      "lat": 48.139259,
-      "lng": 11.559126
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "18",
-       "mode": "tram"
-      },
-      {
-       "label": "29",
-       "mode": "tram"
-      },
-      {
-       "label": "68",
-       "mode": "bus"
-      },
-      {
-       "label": "100",
-       "mode": "bus"
-      },
-      {
-       "label": "101",
-       "mode": "bus"
-      }
-     ],
-     "text": "At Hauptbahnhof Süd, other lines still stop: Tram 18, Tram 29, Bus 68, Bus 100, Bus 101"
-    },
-    {
-     "type": "switch",
-     "from": "Maxmonument",
-     "to": {
-      "id": "de:09162:19",
-      "name": "Maxmonument",
-      "lat": 48.137569,
-      "lng": 11.588079
-     },
-     "minutes": 0,
-     "lines": [
-      {
-       "label": "16",
-       "mode": "tram"
-      },
-      {
-       "label": "27",
-       "mode": "tram"
-      }
-     ],
-     "text": "At Maxmonument, other lines still stop: Tram 16, Tram 27"
-    },
-    {
-     "type": "walk",
-     "from": "Hauptbahnhof Süd",
-     "to": {
-      "id": "de:09162:100",
-      "name": "München Hbf",
-      "lat": 48.140291,
-      "lng": 11.559602
-     },
-     "minutes": 2,
-     "lines": [
-      {
-       "label": "S1",
-       "mode": "sbahn"
-      },
-      {
-       "label": "S2",
-       "mode": "sbahn"
-      },
-      {
-       "label": "S3",
-       "mode": "sbahn"
-      },
-      {
-       "label": "S4",
-       "mode": "sbahn"
-      },
-      {
-       "label": "S5",
-       "mode": "sbahn"
-      }
-     ],
-     "text": "From Hauptbahnhof Süd, walk ~2 min to München Hbf: S1, S2, S3, S4, S5"
-    }
-   ]
   },
   {
    "id": "event-demo-march-odeonsplatz",
@@ -1419,1458 +700,6 @@ globalThis.TransportGapsToday = {
      "text": "Marches usually hold up buses and trams on surface streets for 30–60 minutes; the U-Bahn underneath keeps running."
     }
    ]
-  },
-  {
-   "id": "mvg-h6utc6",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 51/151/168/N78: stop moved",
-   "original": "Hirschgartenallee \u003c> Waldfriedhof: Haltestellenverlegungen wegen Bau der Tram-Westtangente",
-   "details": "Wegen Bauarbeiten für die Tram-Westtangente müssen die bestehenden Haltestellen der Buslinien 51, 151, 168 und N78 im Abschnitt Hirschgartenallee - Laim Bf. - Holzapfelkreuth - Waldfriedhof (Haupteingang) dem Baufortschritt folgend verlegt werden. Bitte beachten Sie die Informationen an Ihrer Haltestelle sowie auf unserer hier verlinkten Sonderseite. Kurzfristige Änderungen aufgrund der Bauabläufe bleiben…",
-   "place": "Bus 51/151/168/N78 (line-wide)",
-   "lines": [
-    {
-     "label": "51",
-     "mode": "bus"
-    },
-    {
-     "label": "151",
-     "mode": "bus"
-    },
-    {
-     "label": "168",
-     "mode": "bus"
-    },
-    {
-     "label": "N78",
-     "mode": "bus"
-    }
-   ],
-   "start": "2025-10-30T23:01:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1yplxlt",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 163: stop moved",
-   "original": "Linienteilung am S- und U-Bahnhof Moosach wegen Neubau der Eisenbahnbrücke in der Dachauer Straße",
-   "details": "Wegen Brückenbauarbeiten in der Dachauer Straße wird die Buslinie 163 bis Sonntag, 10. Januar 2027 am S-/U-Bahnhof Moosach geteilt. Die Busse fahren in den Abschnitten Allach Bf. Ost \u003c> Krautheimstraße \u003c> Moosach Bf. (Memminger Platz) Moosach Bf. (Breslauer Straße) \u003c> Moosacher St.-Martins-Platz \u003c> Olympia-Einkaufszentrum Die (H) Moosach Bf. ist in Richtung Olympia-Einkaufszentrum zum Haltepunkt 4 in der Breslauer…",
-   "place": "Moosach · Gröbenzeller Straße",
-   "lines": [
-    {
-     "label": "163",
-     "mode": "bus"
-    }
-   ],
-   "start": "2025-10-30T23:01:00.000Z",
-   "end": "2027-01-10T22:59:00.000Z",
-   "location": {
-    "lat": 48.180792,
-    "lng": 11.507643,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.180792,
-     11.507643,
-     "Moosach"
-    ],
-    [
-     48.18311,
-     11.507778,
-     "Gröbenzeller Straße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:300",
-     "name": "Moosach",
-     "lat": 48.180792,
-     "lng": 11.507643,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:366",
-     "name": "Gröbenzeller Straße",
-     "lat": 48.18311,
-     "lng": 11.507778,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-fjjsi5",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus N40/N41: stop moved",
-   "original": "Haltestelle Poccistraße verlegt aus betrieblichen Gründen",
-   "details": "Aus betrieblichen Gründen ist die (H) Poccistraße der Nachtlinien N40 und N41 noch bis Sonntag, 11. April 2027 vor die Einmündung Lindwurmstraße / Güllstraße (Richtung Klinikum Großhadern / Fürstenried West) bzw. vor die Einmündung Lindwurmstraße / Schmellerstraße (Richtung Kieferngarten / Feldmoching) verlegt.",
-   "place": "Poccistraße",
-   "lines": [
-    {
-     "label": "N40",
-     "mode": "bus"
-    },
-    {
-     "label": "N41",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-05-11T11:00:00.000Z",
-   "end": "2027-04-11T21:59:00.000Z",
-   "location": {
-    "lat": 48.125212,
-    "lng": 11.549828,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.125212,
-     11.549828,
-     "Poccistraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:30",
-     "name": "Poccistraße",
-     "lat": 48.125212,
-     "lng": 11.549828,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-9d5pqy",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 59: stop moved",
-   "original": "(H) St. Pius in Richtung Giesing Bf. wegen Stromleitungsarbeiten verlegt",
-   "details": "Wegen Stromleitungsarbeiten ist die (H) St. Pius der Buslinie 59 > Giesing Bf. von Montag, 1. Juni bis vsl. Mittwoch, 16. Dezember 2026 um ca. 100 Meter in Fahrtrichtung nach vorne (vor Aschheimer Straße 14, nördlich der Einmündung Piusstraße) verlegt.",
-   "place": "Bus 59 (line-wide)",
-   "lines": [
-    {
-     "label": "59",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-05-17T22:00:00.000Z",
-   "end": "2026-12-16T22:59:00.000Z",
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1sfwllj",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 190/191: stop moved",
-   "original": "(H) Ostbahnhof (Friedenstraße) wegen Bauarbeiten für die 2. S-Bahn-Stammstrecke verlegt",
-   "details": "Wegen Bauarbeiten für die 2. S-Bahn-Stammstrecke ist die (H) Ostbahnhof (Friedenstraße) der Buslinien 190 und 191 ab Montag, 15. Juni 2026 bis auf Weiteres in die Haager Straße verlegt.",
-   "place": "Ostbahnhof Friedenstraße",
-   "lines": [
-    {
-     "label": "190",
-     "mode": "bus"
-    },
-    {
-     "label": "191",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-05-24T22:00:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.127059,
-    "lng": 11.606871,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.127059,
-     11.606871,
-     "Ostbahnhof Friedenstraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:895",
-     "name": "Ostbahnhof Friedenstraße",
-     "lat": 48.127059,
-     "lng": 11.606871,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-nvy1pk",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 160: diverted",
-   "original": "Gräfelfing, Neuer Friedhof > Lochham Bf.: Umleitung wegen Fernwärmebauarbeiten",
-   "details": "Wegen Fernwärmebauarbeiten in Lochham wird die Buslinie 160 > Blutenburg - Allach Bf. (- Karlsfeld) von Montag, 27. Juli , ca. 11:00 Uhr, bis vsl. Freitag, 18. Dezember 2026, ca. 16:00 Uhr, zwischen Gräfelfing Neuer Friedhof und Lochham Bf. umgeleitet. Die (H) Gräfelfing Seeholzenstraße und Am Haag sowie die (H) Am Kirchenhölzl, Würmstraße und Radlbäckstraße entfallen. Auf der Umleitungsstrecke werden die (H)…",
-   "place": "Bus 160 (line-wide)",
-   "lines": [
-    {
-     "label": "160",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-07-05T22:00:00.000Z",
-   "end": "2026-12-18T22:59:00.000Z",
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [
-    "Affected section: Gräfelfing Neuer Friedhof ↔ Lochham Bf"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-ekhz3v",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 185: diverted",
-   "original": "Berg am Laim Bf. (Süd) \u003c> Ursberger Straße: Umleitung wegen Fernwärmebauarbeiten",
-   "details": "Wegen Fernwärmebauarbeiten in der Truderinger Straße wird die Buslinie 185 von Montag, 10. August bis vsl. Freitag, 18. Dezember 2026 zwischen Berg am Laim Bf. (Süd) und Ursberger Straße umgeleitet. Die (H) Berg am Laim Bf. (Süd) ist an die Haltestellen der Buslinien 190 und 191 in der Baumkirchner Straße verlegt, die (H) Ursberger Straße ist in die St.-Veit-Straße verlegt. In Fahrtrichtung Trudering Bf. -…",
-   "place": "Berg am Laim Bf. (Süd) · Ursberger Straße · Josephsburg",
-   "lines": [
-    {
-     "label": "185",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-07-19T22:00:00.000Z",
-   "end": "2026-12-18T22:59:00.000Z",
-   "location": {
-    "lat": 48.133103,
-    "lng": 11.632635,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.133103,
-     11.632635,
-     "Berg am Laim Bf. (Süd)"
-    ],
-    [
-     48.130932,
-     11.645157,
-     "Ursberger Straße"
-    ],
-    [
-     48.126585,
-     11.633812,
-     "Josephsburg"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:899",
-     "name": "Berg am Laim Bf. (Süd)",
-     "lat": 48.133103,
-     "lng": 11.632635,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:941",
-     "name": "Ursberger Straße",
-     "lat": 48.130932,
-     "lng": 11.645157,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:1220",
-     "name": "Josephsburg",
-     "lat": 48.126585,
-     "lng": 11.633812,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1jp5k7u",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 60/N41: diverted",
-   "original": "Aschenbrennerstraße > Hasenbergl: Umleitung wegen Fernwärmebauarbeiten in der Blodigstraße",
-   "details": "Wegen Fernwärmebauarbeiten in der Blodigstraße werden die Buslinien 60 > Olympia-Einkaufszentrum und N41 > Feldmoching Bf. von Dienstag, 15. September bis vsl. Mittwoch, 23. Dezember 2026 zwischen Aschenbrennerstraße und Hasenbergl umgeleitet. Die (H) Stösserstraße ist vor Linkstraße 53 (nach Einmündung Kugystraße) verlegt, die (H) Stanigplatz ist gegenüber Linkstraße 38 (südlich der Harrprechtstraße) verlegt. In…",
-   "place": "Aschenbrennerstraße · Hasenbergl",
-   "lines": [
-    {
-     "label": "60",
-     "mode": "bus"
-    },
-    {
-     "label": "N41",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-08-25T07:00:00.000Z",
-   "end": "2026-12-23T22:59:00.000Z",
-   "location": {
-    "lat": 48.219974,
-    "lng": 11.561138,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.219974,
-     11.561138,
-     "Aschenbrennerstraße"
-    ],
-    [
-     48.213288,
-     11.556,
-     "Hasenbergl"
-    ],
-    [
-     48.219764,
-     11.557078,
-     "Stösserstraße"
-    ],
-    [
-     48.216502,
-     11.553242,
-     "Stanigplatz"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:788",
-     "name": "Aschenbrennerstraße",
-     "lat": 48.219974,
-     "lng": 11.561138,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:790",
-     "name": "Hasenbergl",
-     "lat": 48.213288,
-     "lng": 11.556,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:351",
-     "name": "Stösserstraße",
-     "lat": 48.219764,
-     "lng": 11.557078,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:349",
-     "name": "Stanigplatz",
-     "lat": 48.216502,
-     "lng": 11.553242,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Aschenbrennerstraße ↔ Hasenbergl"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-pmmx4x",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 174: stop moved",
-   "original": "(H) Siedlung am Hart wegen Fernwärmebauarbeiten in der Rathenaustraße verlegt",
-   "details": "Wegen Fernwärmebauarbeiten in der Rathenaustraße ist die (H) Siedlung am Hart der Buslinie 174 von Donnerstag, 3. September, ca. 8:00 Uhr, bis vsl. Freitag, 18. Dezember 2026 in die Goldmarkstraße (vor Einmündung Dientzenhoferstraße) verlegt.",
-   "place": "Siedlung am Hart",
-   "lines": [
-    {
-     "label": "174",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-08-26T22:00:00.000Z",
-   "end": "2026-12-18T22:59:00.000Z",
-   "location": {
-    "lat": 48.201207,
-    "lng": 11.577011,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.201207,
-     11.577011,
-     "Siedlung am Hart"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:413",
-     "name": "Siedlung am Hart",
-     "lat": 48.201207,
-     "lng": 11.577011,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-t70zn4",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 59: stop moved",
-   "original": "(H) Böhmerwaldplatz in Richtung Ackermannbogen wegen Stromleitungsarbeiten verlegt",
-   "details": "Wegen Stromleitungsarbeiten ist die (H) Böhmerwaldplatz der Buslinie 59 > Ackermannbogen von Dienstag, 29. September, ca. 9:00 Uhr, bis vsl. Freitag, 18. Dezember 2026 vor die Einmündung Richard-Strauss-Straße / Stuntzstraße verlegt.",
-   "place": "Böhmerwaldplatz",
-   "lines": [
-    {
-     "label": "59",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-09-27T22:00:00.000Z",
-   "end": "2026-12-18T22:59:00.000Z",
-   "location": {
-    "lat": 48.14351,
-    "lng": 11.615522,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.14351,
-     11.615522,
-     "Böhmerwaldplatz"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:560",
-     "name": "Böhmerwaldplatz",
-     "lat": 48.14351,
-     "lng": 11.615522,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-35vn7a",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 135: stop moved",
-   "original": "(H) Melchiorstraße in Richtung Waldfriedhof Solln wegen Gas- und Wasserleitungsarbeiten verlegt",
-   "details": "Wegen Gas- und Wasserleitungsarbeiten ist die (H) Melchiorstraße der Buslinie 135 > Waldfriedhof Solln von Freitag, 23. Oktober bis vsl. Freitag, 18. Dezember 2026 vor die Einmündung Wolfratshauser Straße / Melchiorstraße (Wolfratshauser Straße 260) verlegt.",
-   "place": "Melchiorstraße",
-   "lines": [
-    {
-     "label": "135",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-10-08T22:00:00.000Z",
-   "end": "2026-12-18T22:59:45.000Z",
-   "location": {
-    "lat": 48.072382,
-    "lng": 11.519932,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.072382,
-     11.519932,
-     "Melchiorstraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1326",
-     "name": "Melchiorstraße",
-     "lat": 48.072382,
-     "lng": 11.519932,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-n6oj86",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "S3/S6/S8/S4: timetable change",
-   "original": "Bauarbeiten am Bahnhof Laim (25. August 2026 bis voraussichtlich Mitte 2028)",
-   "details": "Ab dem 25. August 2026 ist aufgrund von Bauarbeiten am Bahnhof Laim bis Mitte 2028 mit Änderungen bei den Fahrten in Richtung Münchner Innenstadt zu rechnen. Diese Änderungen betreffen ausschließlich die Fahrten in Richtung Innenstadt. Bei den Fahrten aus der Stadt heraus halten alle S-Bahn-Züge weiterhin wie gewohnt in Laim. Fahrgäste, die aus Richtung Pasing kommen und mit den Linien S3, S4, S6 oder S8 nach Laim…",
-   "place": "Laim",
-   "lines": [
-    {
-     "label": "S3",
-     "mode": "sbahn"
-    },
-    {
-     "label": "S6",
-     "mode": "sbahn"
-    },
-    {
-     "label": "S8",
-     "mode": "sbahn"
-    },
-    {
-     "label": "S4",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-10-09T13:00:00.000Z",
-   "end": "2028-08-31T21:59:00.000Z",
-   "location": {
-    "lat": 48.143905,
-    "lng": 11.50326,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.143905,
-     11.50326,
-     "Laim"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:9",
-     "name": "Laim",
-     "lat": 48.143905,
-     "lng": 11.50326,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-fxbrs1",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 64: diverted",
-   "original": "Vollmannstraße > Arabellapark: Umleitung wegen Stromleitungsarbeiten in der Vollmannstraße",
-   "details": "Wegen Stromleitungsarbeiten in der Vollmannstraße wird die Buslinie X30 bzw. 64 > Arabellapark (neue Liniennummer ab Fahrplanwechsel am Sonntag, 13. Dezember 2026) zwischen Vollmannstraße und Arabellapark umgeleitet. Die (H) Cosimabad und Arabellapark (Klinikum Bogenhausen) entfallen.",
-   "place": "Vollmannstraße · Arabellapark",
-   "lines": [
-    {
-     "label": "64",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-10-19T22:00:00.000Z",
-   "end": "2026-12-22T22:59:37.000Z",
-   "location": {
-    "lat": 48.147466,
-    "lng": 11.628341,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.147466,
-     11.628341,
-     "Vollmannstraße"
-    ],
-    [
-     48.153279,
-     11.620427,
-     "Arabellapark"
-    ],
-    [
-     48.153501,
-     11.629167,
-     "Cosimabad"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:610",
-     "name": "Vollmannstraße",
-     "lat": 48.147466,
-     "lng": 11.628341,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:670",
-     "name": "Arabellapark",
-     "lat": 48.153279,
-     "lng": 11.620427,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:653",
-     "name": "Cosimabad",
-     "lat": 48.153501,
-     "lng": 11.629167,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Vollmannstraße ↔ Arabellapark"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-g497o0",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus N40/N41/N45: stop moved",
-   "original": "(H) Karlsplatz (Stachus) in Richtung Klinikum Großhadern / Fürstenried West / Waldperlach verlegt aus betrieblichen Gründen",
-   "details": "Aus betrieblichen Gründen wird die (H) Karlsplatz (Stachus) der Nachtlinien N40 > Klinikum Großhadern, N41 > Fürstenried West und N45 > Waldperlach ab Dienstag, 27. Oktober 2026 vor den Justizpalast (vor der Einmündung Karlsplatz / Prielmayerstraße) verlegt.",
-   "place": "Karlsplatz (Stachus)",
-   "lines": [
-    {
-     "label": "N40",
-     "mode": "bus"
-    },
-    {
-     "label": "N41",
-     "mode": "bus"
-    },
-    {
-     "label": "N45",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-10-20T06:00:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.139505,
-    "lng": 11.566133,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.139505,
-     11.566133,
-     "Karlsplatz (Stachus)"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1",
-     "name": "Karlsplatz (Stachus)",
-     "lat": 48.139505,
-     "lng": 11.566133,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-afd93",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 153/154: diverted",
-   "original": "Josephsplatz \u003c> Infanteriestraße Süd: Umleitung wegen Wasserleitungsarbeiten",
-   "details": "Wegen Wasserleitungsarbeiten in der Görresstraße werden die Buslinien 153 und 154 von Montag, 30. November, ca. 9:00 Uhr, bis vsl. Dienstag, 22. Dezember 2026 zwischen Josephsplatz und Infanteriestraße Süd umgeleitet. Die (H) Görresstraße ist vor Görresstraße 40 (> Nordbad / Hochschule München) bzw. vor Görresstraße 41 (> Odeonsplatz / Westerlandanger) verlegt.",
-   "place": "Josephsplatz · Infanteriestraße Süd",
-   "lines": [
-    {
-     "label": "153",
-     "mode": "bus"
-    },
-    {
-     "label": "154",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-08T23:00:00.000Z",
-   "end": "2026-12-22T22:59:00.000Z",
-   "location": {
-    "lat": 48.155658,
-    "lng": 11.567058,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.155658,
-     11.567058,
-     "Josephsplatz"
-    ],
-    [
-     48.156485,
-     11.559054,
-     "Infanteriestraße Süd"
-    ],
-    [
-     48.155994,
-     11.56218,
-     "Görresstraße"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:130",
-     "name": "Josephsplatz",
-     "lat": 48.155658,
-     "lng": 11.567058,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:45",
-     "name": "Infanteriestraße Süd",
-     "lat": 48.156485,
-     "lng": 11.559054,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:35",
-     "name": "Görresstraße",
-     "lat": 48.155994,
-     "lng": 11.56218,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Josephsplatz ↔ Infanteriestraße Süd"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-2xluog",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus N81: diverted",
-   "original": "Lochhausen Bf. > Sumpfmeisenweg: Umleitung wegen Bauarbeiten im Kleiberweg",
-   "details": "Wegen Bauarbeiten im Kleiberweg wird die Nachtlinie N81 von Dienstag, 1. Dezember bis vsl. Mittwoch, 23. Dezember 2026 zwischen Lochhausen Bf. und Sumpfmeisenweg umgeleitet. Die (H) Kleiberweg entfällt. Auf der Umleitungsstrecke werden die (H) Ziegeleistraße und Federseestraße der Buslinie 162 > Eichelhäherstraße bedient.",
-   "place": "Kleiberweg · Ziegeleistraße · Federseestraße +2",
-   "lines": [
-    {
-     "label": "N81",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-10T00:00:00.000Z",
-   "end": "2026-12-23T04:00:20.000Z",
-   "location": {
-    "lat": 48.178432,
-    "lng": 11.402648,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.178432,
-     11.402648,
-     "Kleiberweg"
-    ],
-    [
-     48.176335,
-     11.403457,
-     "Ziegeleistraße"
-    ],
-    [
-     48.175508,
-     11.398031,
-     "Federseestraße"
-    ],
-    [
-     48.176425,
-     11.407984,
-     "Lochhausen"
-    ],
-    [
-     48.17969,
-     11.398444,
-     "Sumpfmeisenweg"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:1775",
-     "name": "Kleiberweg",
-     "lat": 48.178432,
-     "lng": 11.402648,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:1746",
-     "name": "Ziegeleistraße",
-     "lat": 48.176335,
-     "lng": 11.403457,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:1748",
-     "name": "Federseestraße",
-     "lat": 48.175508,
-     "lng": 11.398031,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:1810",
-     "name": "Lochhausen",
-     "lat": 48.176425,
-     "lng": 11.407984,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:1744",
-     "name": "Sumpfmeisenweg",
-     "lat": 48.17969,
-     "lng": 11.398444,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1he97m1",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Tram 19/21: timetable change",
-   "original": "Fahrplanwechsel: Tausch der Linienäste im Münchner Osten",
-   "details": "Die Tramlinien 19 und 21 tauschen zum Fahrplanwechsel ihre Linienäste östlich des Max-Weber-Platzes: Tram 19: Pasing Bf. - Lautensackstr. - Hauptbahnhof - Karlsplatz (Stachus) - Maxmonument - Max-Weber-Platz - Ostbahnhof - St.-Veit-Straße Tram 21: Westfriedhof - Leonrodplatz - Hauptbahnhof Nord - Karlsplatz (Stachus) - Maxmonument - Max-Weber-Platz - Einsteinstraße - Berg am Laim Bf. Die Tram 19 und N19 fahren…",
-   "place": "Tram 19/21 (line-wide)",
-   "lines": [
-    {
-     "label": "19",
-     "mode": "tram"
-    },
-    {
-     "label": "21",
-     "mode": "tram"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-essmlc",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 52: timetable change",
-   "original": "Fahrplanwechsel: Neuer Linienweg durch die nördliche Au zum Marienplatz",
-   "details": "Die Buslinie 52 fährt ab Schweigerstraße via Lilien- bzw. Zeppelinstraße, Deutsches Museum und Isartor zum S-/U-Bf. Marienplatz. Der bisherige Linienweg via Gärtnerplatztheater und Viktualienmarkt zum Sendlinger Tor wird weiterhin von der Buslinie 62 bedient. Die (H) Tierpark (Alemannenstraße) wird in (H) Tierpark Hellabrunn umbenannt. Neu eingerichtet werden die (H) Zwingerstraße, Kreuzplätzchen und Paulanerplatz.…",
-   "place": "Bus 52 (line-wide)",
-   "lines": [
-    {
-     "label": "52",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-lit9xh",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 100/101: timetable change",
-   "original": "Fahrplanwechsel: Neue Verbindungen in der Innenstadt",
-   "details": "Die Buslinie 100 erhält zum Fahrplanwechsel einen verlängerten Linienweg, die Buslinie 101 wird neu eingeführt: Bus 100: Silberhornstr. - Goetheplatz - Hauptbahnhof Nord/Süd - Pinakotheken/Pinakothek der Moderne - Odeonsplatz - Prinzregentenplatz - Ostbahnhof Bus 101: Silberhornstr. - Goetheplatz - Hauptbahnhof Nord/Süd - Pinakotheken/Pinakothek der Moderne - Universität - Herkomerplatz - Arabellapark -…",
-   "place": "Bus 100/101 (line-wide)",
-   "lines": [
-    {
-     "label": "100",
-     "mode": "bus"
-    },
-    {
-     "label": "101",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-1h570pn",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 132: timetable change",
-   "original": "Fahrplanwechsel: Neue Endhaltestelle am S-Bahnhof Isartor",
-   "details": "Die Buslinie 132 beginnt bzw. endet künftig mit allen Fahrten an der (H) Isartor, Zweibrückenstraße. Der weitere Linienweg bis/ab Marienplatz wird von der neu geführten Buslinie 52 übernommen. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 132 (line-wide)",
-   "lines": [
-    {
-     "label": "132",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-zqowdq",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 160: timetable change",
-   "original": "Fahrplanwechsel: Neue Endhaltestelle am Gymnasium Karlsfeld",
-   "details": "Die Buslinie 160 beginnt bzw. endet montags bis freitags an der (H) Karlsfeld, Gymnasium. Samstag beginnen bzw. enden alle Fahrten am S-Bahnhof Allach. Der Linienweg zwischen Karlsfeld Bf. West, Karlsfeld Rathaus und Karlsfeld Gartenstraße wird von den Regionalbuslinien 701 und 711 übernommen. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 160 (line-wide)",
-   "lines": [
-    {
-     "label": "160",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-14zspi0",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 101: timetable change",
-   "original": "Fahrplanwechsel: Bus 184 wird durch neue Buslinie 101 ersetzt",
-   "details": "Die Buslinie 184 (Bruno-Walter-Ring \u003c> Arabellapark) wird zum Fahrplanwechsel durch die neue Buslinie 101 ersetzt. Die Buslinie 101 fährt ab Arabellapark weiter via Herkomerplatz, Universität, Pinakothek/Pinakothek der Moderne, Hauptbahnhof und Goetheplatz bis zum U-Bahnhof Silberhornstraße. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 101 (line-wide)",
-   "lines": [
-    {
-     "label": "101",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-ocmq9t",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 187: timetable change",
-   "original": "Fahrplanwechsel: Geänderter Linienweg Arabellapark - Rümelinstr. - Richard-Strauss-Str.",
-   "details": "Die Buslinie 187 bedient den Linienweg Arabellapark - Bürgerpark Oberföhring - Rümelinstraße - Herkomerplatz - Richard-Strauss-Straße im 20-Minuten-Takt. Weitere Informationen sowie Ihre Fahrtalternativen im Abschnitt Richard-Strauss-Straße - Berg am Laim Bf. - Michaelibad finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 187 (line-wide)",
-   "lines": [
-    {
-     "label": "187",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-sxo68i",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 199: timetable change",
-   "original": "Fahrplanwechsel: Verlängerter Linienweg zum S-Bahnhof Berg am Laim",
-   "details": "Die Buslinie 199 wird vom U-Bahnhof Michaelibad via Josephsburg zum S-Bahnhof Berg am Laim verlängert und ersetzt in diesem Abschnitt die bisherige Buslinie 187. Am U-Bahnhof Michaelibad bedient die Buslinie 199 künftig das Haltestellenpaar in der St.-Michael-Straße. In Neuperlach wird die (H) Carl-Wery-Straße neu eingerichtet. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 199 (line-wide)",
-   "lines": [
-    {
-     "label": "199",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-14T23:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-109pj8y",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 64: timetable change",
-   "original": "Fahrplanwechsel: Bus X30 wird durch neue Buslinie 64 ersetzt",
-   "details": "Die Buslinie X30 wird zum Fahrplanwechsel durch die neue Buslinie 64 (Arabellapark - Ostbahnhof - Silberhornstr. - Candidplatz - Brudermühlstr. - Harras - Waldfriedhof - Lorettoplatz) ersetzt. Die Buslinie 64 verkehrt an allen Tagen und bedient zusätzlich die Haltestellen, die bisher vom X30 ohne Halt durchfahren wurden. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Bus 64 (line-wide)",
-   "lines": [
-    {
-     "label": "64",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-15T07:00:00.000Z",
-   "end": null,
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-146epi9",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus X36: timetable change",
-   "original": "Fahrplanwechsel: Geänderter Linienweg Allach Bf. - U-Bf. Studentenstadt",
-   "details": "Die Buslinie X36 fährt ab dem Fahrplanwechsel zwischen Allach Bf., Olympia-Einkaufszentrum, Oberwiesenfeld, Frankfurter Ring und Studentenstadt. Die (H) Alte Heide wird künftig von der Buslinie 177 bedient. Weitere Informationen finden Sie auf unserer Sonderseite mvg.de/fahrplanwechsel.",
-   "place": "Alte Heide",
-   "lines": [
-    {
-     "label": "X36",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-11-15T07:00:00.000Z",
-   "end": null,
-   "location": {
-    "lat": 48.179097,
-    "lng": 11.60317,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.179097,
-     11.60317,
-     "Alte Heide"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:530",
-     "name": "Alte Heide",
-     "lat": 48.179097,
-     "lng": 11.60317,
-     "role": "listed"
-    }
-   ],
-   "segments": [],
-   "operatorAdvice": [],
-   "advice": "Planned change: check the timetable for your trip.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-woga5p",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "S6: delays",
-   "original": "Baustelleninformation für die S 6 in der Nacht vom 01. März 2027  auf 02.März 2027 - Es kommt zu folgenden Einschränkungen:",
-   "details": "📅 Zeitraum: 01. März 2027 auf 02.März 2027 von 22:00 Uhr bis 03:00 Uhr 🚈 Linie: S 6 🚧 Streckenabschnitt: Ostbahnhof ↔ Ebersberg ❌ Einschränkungen: Zugausfällen, 60-Minuten-Takt und Verspätungen ℹ️ Grund: Instandhaltungsarbeiten Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.",
-   "place": "S6 (line-wide)",
-   "lines": [
-    {
-     "label": "S6",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-12-01T07:54:00.000Z",
-   "end": "2027-03-02T02:00:00.000Z",
-   "location": null,
-   "points": [],
-   "stops": [],
-   "segments": [],
-   "operatorAdvice": [
-    "Expected to last until about 03:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-lsnnr3",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "S8: replacement buses",
-   "original": "Zugausfall und Ersatzverkehr zwischen Leuchtenbergring und Johanneskirchen (Nacht 17./18.12.2026)",
-   "details": "Auf Grund von Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring kommt es in der Nacht von Donnerstag, 17.12.2026, auf Freitag, 18.12.2026, von 22:10 Uhr bis 04:00 Uhr zu einem Ausfall der S8 zwischen Leuchtenbergring und Johanneskirchen. Zwischen Ostbahnhof und Johanneskirchen besteht Ersatzverkehr mit Bussen.",
-   "place": "Leuchtenbergring · Johanneskirchen",
-   "lines": [
-    {
-     "label": "S8",
-     "mode": "sbahn"
-    }
-   ],
-   "start": "2026-12-03T21:10:00.000Z",
-   "end": "2026-12-18T03:00:00.000Z",
-   "location": {
-    "lat": 48.134266,
-    "lng": 11.615944,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.134266,
-     11.615944,
-     "Leuchtenbergring"
-    ],
-    [
-     48.168529,
-     11.645957,
-     "Johanneskirchen"
-    ],
-    [
-     48.156551,
-     11.6484,
-     "Englschalking"
-    ],
-    [
-     48.149144,
-     11.649353,
-     "Daglfing"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:900",
-     "name": "Leuchtenbergring",
-     "lat": 48.134266,
-     "lng": 11.615944,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:720",
-     "name": "Johanneskirchen",
-     "lat": 48.168529,
-     "lng": 11.645957,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:710",
-     "name": "Englschalking",
-     "lat": 48.156551,
-     "lng": 11.6484,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:700",
-     "name": "Daglfing",
-     "lat": 48.149144,
-     "lng": 11.649353,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Leuchtenbergring ↔ Johanneskirchen"
-   ],
-   "operatorAdvice": [
-    "Replacement buses (SEV) cover the affected section.",
-    "Expected to last until about 04:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
-  },
-  {
-   "id": "mvg-6qjmo8",
-   "cause": "works",
-   "status": "official",
-   "severity": 1,
-   "title": "Bus 144: diverted",
-   "original": "Spiridon-Louis-Ring \u003c> Olympiapark West: Umleitung wegen Silvesterlauf im Olympiapark",
-   "details": "Wegen des Silvesterlaufs im Olympiapark wird die Buslinie 144 am Donnerstag, 31. Dezember 2026 von ca. 8:00 bis 15:00 Uhr zwischen Spiridon-Louis-Ring und Olympiapark West umgeleitet. Die (H) Olympiaberg, Olympiasee, Toni-Merkens-Weg und Sapporobogen entfallen.",
-   "place": "Spiridon-Louis-Ring · Olympiapark West",
-   "lines": [
-    {
-     "label": "144",
-     "mode": "bus"
-    }
-   ],
-   "start": "2026-12-10T07:00:00.000Z",
-   "end": "2026-12-31T14:00:05.000Z",
-   "location": {
-    "lat": 48.167882,
-    "lng": 11.55476,
-    "precision": "station"
-   },
-   "points": [
-    [
-     48.167882,
-     11.55476,
-     "Spiridon-Louis-Ring"
-    ],
-    [
-     48.16639,
-     11.537423,
-     "Olympiapark West"
-    ],
-    [
-     48.169206,
-     11.549199,
-     "Olympiaberg"
-    ],
-    [
-     48.171441,
-     11.545983,
-     "Olympiasee"
-    ],
-    [
-     48.170536,
-     11.539641,
-     "Toni-Merkens-Weg"
-    ],
-    [
-     48.169398,
-     11.53744,
-     "Sapporobogen"
-    ]
-   ],
-   "stops": [
-    {
-     "id": "de:09162:9015",
-     "name": "Spiridon-Louis-Ring",
-     "lat": 48.167882,
-     "lng": 11.55476,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:306",
-     "name": "Olympiapark West",
-     "lat": 48.16639,
-     "lng": 11.537423,
-     "role": "end"
-    },
-    {
-     "id": "de:09162:9029",
-     "name": "Olympiaberg",
-     "lat": 48.169206,
-     "lng": 11.549199,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:290",
-     "name": "Olympiasee",
-     "lat": 48.171441,
-     "lng": 11.545983,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:8888",
-     "name": "Toni-Merkens-Weg",
-     "lat": 48.170536,
-     "lng": 11.539641,
-     "role": "listed"
-    },
-    {
-     "id": "de:09162:291",
-     "name": "Sapporobogen",
-     "lat": 48.169398,
-     "lng": 11.53744,
-     "role": "listed"
-    }
-   ],
-   "segments": [
-    "Affected section: Spiridon-Louis-Ring ↔ Olympiapark West"
-   ],
-   "operatorAdvice": [
-    "Vehicles are diverted, so some stops are skipped.",
-    "Expected to last until about 15:00."
-   ],
-   "advice": "Long-running planned change: check your usual connection.",
-   "source": {
-    "name": "MVG service notices",
-    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html"
-   }
   },
   {
    "id": "event-demo-lift-sendlinger-tor",
@@ -3017,6 +846,26 @@ globalThis.TransportGapsToday = {
    ]
   },
   {
+   "id": "news-5nn2ir",
+   "cause": "news",
+   "topic": "works",
+   "status": "lead",
+   "severity": 1,
+   "title": "Baureferat stoppt Bauarbeiten an mehreren Münchner Straßen – Fahrbahnen wieder frei für Autofahrer",
+   "details": "Headline from local news. Transport impact not confirmed: open the article to check.",
+   "place": "Munich (location not extracted)",
+   "lines": [],
+   "start": "2026-12-16T13:56:06.000Z",
+   "end": null,
+   "location": null,
+   "points": [],
+   "advice": "Treat as a lead, not a confirmed disruption.",
+   "source": {
+    "name": "tz.de München (headlines)",
+    "url": "https://www.tz.de/muenchen/stadt/baureferat-stoppt-bauarbeiten-an-mehreren-muenchner-strassen-fahrbahnen-wieder-frei-fuer-autofahrer-94642151.html"
+   }
+  },
+  {
    "id": "event-tollwood-winter-2026",
    "cause": "event",
    "status": "announced",
@@ -3073,15 +922,15 @@ globalThis.TransportGapsToday = {
     "name": "Altstadt",
     "lat": 48.1372,
     "lng": 11.5755,
-    "temperature": 2,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.5,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.4,
-     "max": 8.1,
+     "max": 9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3097,15 +946,15 @@ globalThis.TransportGapsToday = {
     "name": "Schwabing",
     "lat": 48.165,
     "lng": 11.586,
-    "temperature": 2.3,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 6.4,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.6,
-     "max": 6.9,
+     "max": 8.5,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3121,15 +970,15 @@ globalThis.TransportGapsToday = {
     "name": "Maxvorstadt",
     "lat": 48.15,
     "lng": 11.568,
-    "temperature": 2.7,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.4,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 1,
-     "max": 7.6,
+     "max": 8.9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3145,15 +994,15 @@ globalThis.TransportGapsToday = {
     "name": "Neuhausen",
     "lat": 48.155,
     "lng": 11.533,
-    "temperature": 2.9,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.5,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.4,
-     "max": 8.1,
+     "max": 9.2,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3169,15 +1018,15 @@ globalThis.TransportGapsToday = {
     "name": "Pasing",
     "lat": 48.149,
     "lng": 11.461,
-    "temperature": 2.2,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.3,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": -0.1,
-     "max": 7.7,
+     "max": 9.2,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3193,15 +1042,15 @@ globalThis.TransportGapsToday = {
     "name": "Sendling",
     "lat": 48.118,
     "lng": 11.54,
-    "temperature": 2.2,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.6,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.5,
-     "max": 8,
+     "max": 9.1,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3217,15 +1066,15 @@ globalThis.TransportGapsToday = {
     "name": "Giesing",
     "lat": 48.11,
     "lng": 11.585,
-    "temperature": 1.6,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": -0.2,
-     "max": 7.5,
+     "max": 8.9,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3241,15 +1090,15 @@ globalThis.TransportGapsToday = {
     "name": "Haidhausen",
     "lat": 48.13,
     "lng": 11.6,
-    "temperature": 1.9,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.2,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": 0.5,
-     "max": 7.5,
+     "min": 0.4,
+     "max": 8.8,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3265,15 +1114,15 @@ globalThis.TransportGapsToday = {
     "name": "Bogenhausen",
     "lat": 48.153,
     "lng": 11.615,
-    "temperature": 2.1,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 6.6,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.5,
-     "max": 7.1,
+     "max": 8.7,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3289,15 +1138,15 @@ globalThis.TransportGapsToday = {
     "name": "Trudering-Riem",
     "lat": 48.126,
     "lng": 11.665,
-    "temperature": 1.7,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 6.4,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
-     "min": 0.1,
-     "max": 7.3,
+     "min": 0,
+     "max": 8.8,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3313,15 +1162,15 @@ globalThis.TransportGapsToday = {
     "name": "Milbertshofen",
     "lat": 48.183,
     "lng": 11.57,
-    "temperature": 2.2,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 6.6,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0.1,
-     "max": 6.7,
+     "max": 8.5,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3337,15 +1186,15 @@ globalThis.TransportGapsToday = {
     "name": "Moosach",
     "lat": 48.18,
     "lng": 11.51,
-    "temperature": 1.9,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 6.8,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": -0.3,
-     "max": 5.4,
+     "max": 8.7,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3361,15 +1210,15 @@ globalThis.TransportGapsToday = {
     "name": "Freimann",
     "lat": 48.203,
     "lng": 11.61,
-    "temperature": 1.4,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 5.4,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": -0.6,
-     "max": 6.3,
+     "max": 8.3,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3385,15 +1234,15 @@ globalThis.TransportGapsToday = {
     "name": "Hadern",
     "lat": 48.115,
     "lng": 11.485,
-    "temperature": 2.5,
-    "code": 0,
-    "icon": "☀️",
-    "label": "Clear",
+    "temperature": 7.5,
+    "code": 2,
+    "icon": "⛅",
+    "label": "Partly cloudy",
     "snowfallNext": 0,
     "precipitationNext": 0,
     "today": {
      "min": 0,
-     "max": 8.3,
+     "max": 9.2,
      "snowfall": 0,
      "precipitation": 0,
      "chance": 0,
@@ -3409,12 +1258,12 @@ globalThis.TransportGapsToday = {
    "level": 1,
    "kind": "fog",
    "advice": "Fog: road traffic slower.",
-   "icon": "☀️",
-   "label": "Clear",
-   "temperature": 2.1,
+   "icon": "⛅",
+   "label": "Partly cloudy",
+   "temperature": 6.9,
    "today": {
     "min": 0.4,
-    "max": 8.1,
+    "max": 9,
     "snowfall": 0,
     "precipitation": 0,
     "chance": 0,
@@ -3425,1179 +1274,41 @@ globalThis.TransportGapsToday = {
    "wetDistricts": []
   }
  },
- "alerts": [],
- "network": {
-  "updatedAt": "2026-12-16T09:02:36.213Z",
-  "lines": [
-   {
-    "label": "U1",
-    "mode": "ubahn",
-    "status": "ok",
-    "avg": 0.3,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 17,
-    "hubs": [
-     "Sendlinger Tor",
-     "Kolumbusplatz",
-     "Rotkreuzplatz"
-    ],
-    "worstHub": "Sendlinger Tor",
-    "incident": false
-   },
-   {
-    "label": "U2",
-    "mode": "ubahn",
-    "status": "ok",
-    "avg": 0.4,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 54,
-    "hubs": [
-     "Sendlinger Tor",
-     "Scheidplatz",
-     "Innsbrucker Ring",
-     "Kolumbusplatz",
-     "Giesing"
-    ],
-    "worstHub": "Giesing",
-    "incident": false
-   },
-   {
-    "label": "U3",
-    "mode": "ubahn",
-    "status": "ok",
-    "avg": 1.6,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 24,
-    "hubs": [
-     "Sendlinger Tor",
-     "Marienplatz",
-     "Scheidplatz",
-     "Odeonsplatz",
-     "Münchner Freiheit",
-     "Moosach"
-    ],
-    "worstHub": "Marienplatz",
-    "incident": false
-   },
-   {
-    "label": "U4",
-    "mode": "ubahn",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 9,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Odeonsplatz",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "U5",
-    "mode": "ubahn",
-    "status": "disrupted",
-    "avg": 0.5,
-    "max": 1,
-    "cancelled": 3,
-    "seen": 42,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Ostbahnhof",
-     "Odeonsplatz",
-     "Max-Weber-Platz",
-     "Innsbrucker Ring"
-    ],
-    "worstHub": "Ostbahnhof",
-    "incident": false
-   },
-   {
-    "label": "U6",
-    "mode": "ubahn",
-    "status": "ok",
-    "avg": 0,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 35,
-    "hubs": [
-     "Sendlinger Tor",
-     "Marienplatz",
-     "Odeonsplatz",
-     "Münchner Freiheit",
-     "Harras"
-    ],
-    "worstHub": "Sendlinger Tor",
-    "incident": false
-   },
-   {
-    "label": "S1",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 6.1,
-    "max": 10,
-    "cancelled": 0,
-    "seen": 31,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Moosach",
-     "Laim"
-    ],
-    "worstHub": "Hauptbahnhof",
-    "incident": false
-   },
-   {
-    "label": "S2",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 5.5,
-    "max": 8,
-    "cancelled": 0,
-    "seen": 11,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Laim"
-    ],
-    "worstHub": "Marienplatz",
-    "incident": false
-   },
-   {
-    "label": "S3",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 5.1,
-    "max": 7,
-    "cancelled": 0,
-    "seen": 15,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Pasing",
-     "Giesing",
-     "Laim"
-    ],
-    "worstHub": "Karlsplatz (Stachus)",
-    "incident": false
-   },
-   {
-    "label": "S4",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 5.5,
-    "max": 8,
-    "cancelled": 0,
-    "seen": 14,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Pasing",
-     "Laim"
-    ],
-    "worstHub": "Hauptbahnhof",
-    "incident": false
-   },
-   {
-    "label": "S5",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 4.7,
-    "max": 7,
-    "cancelled": 0,
-    "seen": 13,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Pasing",
-     "Giesing",
-     "Laim"
-    ],
-    "worstHub": "Hauptbahnhof",
-    "incident": false
-   },
-   {
-    "label": "S6",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 3.6,
-    "max": 6,
-    "cancelled": 0,
-    "seen": 11,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Pasing",
-     "Laim"
-    ],
-    "worstHub": "Hauptbahnhof",
-    "incident": false
-   },
-   {
-    "label": "S7",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 3.5,
-    "max": 7,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Hauptbahnhof",
-     "Harras"
-    ],
-    "worstHub": "Harras",
-    "incident": false
-   },
-   {
-    "label": "S8",
-    "mode": "sbahn",
-    "status": "delayed",
-    "avg": 4.8,
-    "max": 7,
-    "cancelled": 0,
-    "seen": 10,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Hauptbahnhof",
-     "Marienplatz",
-     "Ostbahnhof",
-     "Pasing",
-     "Laim"
-    ],
-    "worstHub": "Karlsplatz (Stachus)",
-    "incident": false
-   },
-   {
-    "label": "12",
-    "mode": "tram",
-    "status": "ok",
-    "avg": 1,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 11,
-    "hubs": [
-     "Scheidplatz",
-     "Rotkreuzplatz"
-    ],
-    "worstHub": "Scheidplatz",
-    "incident": false
-   },
-   {
-    "label": "14",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "16",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "17",
-    "mode": "tram",
-    "status": "ok",
-    "avg": 1,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 9,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": "Karlsplatz (Stachus)",
-    "incident": false
-   },
-   {
-    "label": "18",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 8,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor",
-     "Giesing"
-    ],
-    "worstHub": "Sendlinger Tor",
-    "incident": false
-   },
-   {
-    "label": "19",
-    "mode": "tram",
-    "status": "delayed",
-    "avg": 2.8,
-    "max": 10,
-    "cancelled": 0,
-    "seen": 11,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor",
-     "Ostbahnhof",
-     "Pasing",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": "Ostbahnhof",
-    "incident": true
-   },
-   {
-    "label": "20",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Moosach"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "21",
-    "mode": "tram",
-    "status": "disrupted",
-    "avg": 17.5,
-    "max": 23,
-    "cancelled": 0,
-    "seen": 10,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": "Karlsplatz (Stachus)",
-    "incident": true
-   },
-   {
-    "label": "23",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Münchner Freiheit"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "25",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Max-Weber-Platz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "27",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "28",
-    "mode": "tram",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Karlsplatz (Stachus)",
-     "Sendlinger Tor",
-     "Scheidplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "51",
-    "mode": "bus",
-    "status": "delayed",
-    "avg": 6,
-    "max": 6,
-    "cancelled": 0,
-    "seen": 8,
-    "hubs": [
-     "Moosach",
-     "Laim"
-    ],
-    "worstHub": "Laim",
-    "incident": false
-   },
-   {
-    "label": "52",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Marienplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "53",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 2.6,
-    "max": 6,
-    "cancelled": 0,
-    "seen": 16,
-    "hubs": [
-     "Münchner Freiheit",
-     "Harras",
-     "Rotkreuzplatz"
-    ],
-    "worstHub": "Rotkreuzplatz",
-    "incident": false
-   },
-   {
-    "label": "54",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 1.7,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 11,
-    "hubs": [
-     "Ostbahnhof",
-     "Münchner Freiheit",
-     "Harras",
-     "Giesing"
-    ],
-    "worstHub": "Ostbahnhof",
-    "incident": false
-   },
-   {
-    "label": "55",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Ostbahnhof"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "56",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": "Pasing",
-    "incident": false
-   },
-   {
-    "label": "57",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 2.5,
-    "max": 4,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": "Pasing",
-    "incident": false
-   },
-   {
-    "label": "59",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 1,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 7,
-    "hubs": [
-     "Münchner Freiheit",
-     "Giesing"
-    ],
-    "worstHub": "Münchner Freiheit",
-    "incident": false
-   },
-   {
-    "label": "62",
-    "mode": "bus",
-    "status": "delayed",
-    "avg": 3,
-    "max": 5,
-    "cancelled": 0,
-    "seen": 6,
-    "hubs": [
-     "Sendlinger Tor",
-     "Ostbahnhof",
-     "Rotkreuzplatz"
-    ],
-    "worstHub": "Sendlinger Tor",
-    "incident": false
-   },
-   {
-    "label": "63",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Rotkreuzplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "64",
-    "mode": "bus",
-    "status": "delayed",
-    "avg": 3,
-    "max": 4,
-    "cancelled": 0,
-    "seen": 7,
-    "hubs": [
-     "Ostbahnhof",
-     "Harras"
-    ],
-    "worstHub": "Harras",
-    "incident": false
-   },
-   {
-    "label": "100",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Ostbahnhof",
-     "Odeonsplatz",
-     "Kolumbusplatz"
-    ],
-    "worstHub": "Odeonsplatz",
-    "incident": false
-   },
-   {
-    "label": "101",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Kolumbusplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "130",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Harras",
-     "Laim"
-    ],
-    "worstHub": "Harras",
-    "incident": false
-   },
-   {
-    "label": "132",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 6,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Harras"
-    ],
-    "worstHub": "Harras",
-    "incident": false
-   },
-   {
-    "label": "134",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 1,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Harras"
-    ],
-    "worstHub": "Harras",
-    "incident": false
-   },
-   {
-    "label": "139",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Giesing"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "140",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Scheidplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "141",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Scheidplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "142",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Scheidplatz",
-     "Münchner Freiheit"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "144",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 2.5,
-    "max": 4,
-    "cancelled": 0,
-    "seen": 3,
-    "hubs": [
-     "Scheidplatz",
-     "Rotkreuzplatz"
-    ],
-    "worstHub": "Scheidplatz",
-    "incident": false
-   },
-   {
-    "label": "145",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Ostbahnhof"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "149",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Ostbahnhof"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "151",
-    "mode": "bus",
-    "status": "delayed",
-    "avg": 7.5,
-    "max": 11,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Laim"
-    ],
-    "worstHub": "Laim",
-    "incident": false
-   },
-   {
-    "label": "153",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Odeonsplatz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "155",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Ostbahnhof",
-     "Max-Weber-Platz"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "157",
-    "mode": "bus",
-    "status": "ok",
-    "avg": 2,
-    "max": 2,
-    "cancelled": 0,
-    "seen": 6,
-    "hubs": [
-     "Pasing",
-     "Harras",
-     "Laim"
-    ],
-    "worstHub": "Pasing",
-    "incident": false
-   },
-   {
-    "label": "159",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "160",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "162",
-    "mode": "bus",
-    "status": "delayed",
-    "avg": 4.5,
-    "max": 6,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Pasing",
-     "Moosach"
-    ],
-    "worstHub": "Pasing",
-    "incident": false
-   },
-   {
-    "label": "163",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Moosach"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "168",
-    "mode": "bus",
-    "status": "disrupted",
-    "avg": 14.5,
-    "max": 27,
-    "cancelled": 0,
-    "seen": 5,
-    "hubs": [
-     "Laim"
-    ],
-    "worstHub": "Laim",
-    "incident": false
-   },
-   {
-    "label": "169",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 4,
-    "hubs": [
-     "Moosach"
-    ],
-    "worstHub": "Moosach",
-    "incident": false
-   },
-   {
-    "label": "X80",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 2,
-    "hubs": [
-     "Moosach"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "X200",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Ostbahnhof"
-    ],
-    "worstHub": null,
-    "incident": false
-   },
-   {
-    "label": "X730",
-    "mode": "bus",
-    "status": "ok",
-    "avg": null,
-    "max": 0,
-    "cancelled": 0,
-    "seen": 1,
-    "hubs": [
-     "Pasing"
-    ],
-    "worstHub": null,
-    "incident": false
+ "alerts": [
+  {
+   "id": "dwd-3098634",
+   "level": 1,
+   "event": "frost",
+   "headline": "Official WARNING of FROST",
+   "description": "There is a risk of frost (level 1 of 2).\nMinimum temperature: > -3 °C",
+   "instruction": "Hazard(s) to expect: possible frost damage. \nRecommendations for what to do: \nIf necessary, take precautions against frost.",
+   "start": "2026-12-16T19:00:00+00:00",
+   "end": "2026-12-17T09:00:00+00:00",
+   "source": {
+    "name": "Deutscher Wetterdienst via Bright Sky",
+    "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html"
    }
-  ],
-  "hubs": [
-   {
-    "id": "de:09162:1",
-    "name": "Karlsplatz (Stachus)",
-    "lat": 48.139505,
-    "lng": 11.566133,
-    "ok": true,
-    "n": 30,
-    "avg": 5.8,
-    "max": 23,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:50",
-    "name": "Sendlinger Tor",
-    "lat": 48.133444,
-    "lng": 11.566681,
-    "ok": true,
-    "n": 30,
-    "avg": 2.8,
-    "max": 23,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:100",
-    "name": "Hauptbahnhof",
-    "lat": 48.140291,
-    "lng": 11.559602,
-    "ok": true,
-    "n": 30,
-    "avg": 5.1,
-    "max": 10,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:2",
-    "name": "Marienplatz",
-    "lat": 48.137245,
-    "lng": 11.575421,
-    "ok": true,
-    "n": 30,
-    "avg": 5.1,
-    "max": 8,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:400",
-    "name": "Scheidplatz",
-    "lat": 48.171537,
-    "lng": 11.572933,
-    "ok": true,
-    "n": 28,
-    "avg": 2,
-    "max": 4,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:5",
-    "name": "Ostbahnhof",
-    "lat": 48.12815,
-    "lng": 11.604545,
-    "ok": true,
-    "n": 30,
-    "avg": 4.9,
-    "max": 10,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:60",
-    "name": "Odeonsplatz",
-    "lat": 48.142682,
-    "lng": 11.577487,
-    "ok": true,
-    "n": 30,
-    "avg": 1.3,
-    "max": 2,
-    "cancelled": 1
-   },
-   {
-    "id": "de:09162:10",
-    "name": "Pasing",
-    "lat": 48.149144,
-    "lng": 11.460697,
-    "ok": true,
-    "n": 30,
-    "avg": 3.5,
-    "max": 7,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:580",
-    "name": "Max-Weber-Platz",
-    "lat": 48.135693,
-    "lng": 11.598355,
-    "ok": true,
-    "n": 30,
-    "avg": 4,
-    "max": 23,
-    "cancelled": 1
-   },
-   {
-    "id": "de:09162:500",
-    "name": "Münchner Freiheit",
-    "lat": 48.161962,
-    "lng": 11.586497,
-    "ok": true,
-    "n": 30,
-    "avg": 1,
-    "max": 1,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:1130",
-    "name": "Harras",
-    "lat": 48.116895,
-    "lng": 11.536668,
-    "ok": true,
-    "n": 30,
-    "avg": 2.8,
-    "max": 7,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:300",
-    "name": "Moosach",
-    "lat": 48.180792,
-    "lng": 11.507643,
-    "ok": true,
-    "n": 30,
-    "avg": 3.7,
-    "max": 6,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:1060",
-    "name": "Innsbrucker Ring",
-    "lat": 48.120415,
-    "lng": 11.619196,
-    "ok": true,
-    "n": 30,
-    "avg": 0.4,
-    "max": 1,
-    "cancelled": 1
-   },
-   {
-    "id": "de:09162:160",
-    "name": "Kolumbusplatz",
-    "lat": 48.119323,
-    "lng": 11.576742,
-    "ok": true,
-    "n": 30,
-    "avg": 0,
-    "max": 0,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:1110",
-    "name": "Giesing",
-    "lat": 48.110861,
-    "lng": 11.595247,
-    "ok": true,
-    "n": 30,
-    "avg": 2.7,
-    "max": 6,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:9",
-    "name": "Laim",
-    "lat": 48.143905,
-    "lng": 11.50326,
-    "ok": true,
-    "n": 30,
-    "avg": 7.2,
-    "max": 27,
-    "cancelled": 0
-   },
-   {
-    "id": "de:09162:190",
-    "name": "Rotkreuzplatz",
-    "lat": 48.153423,
-    "lng": 11.53312,
-    "ok": true,
-    "n": 27,
-    "avg": 2,
-    "max": 6,
-    "cancelled": 0
-   }
-  ],
-  "hubsOk": 17,
-  "hubsTotal": 17
- },
+  }
+ ],
+ "network": null,
  "roads": {
-  "snapshotDay": "2026-12-16",
-  "fetchedAt": "2026-12-16T09:02:34.585Z",
-  "totalRecords": 5062,
-  "activeWorks": 2367,
-  "onRoadToday": 833
+  "snapshotDay": "2026-12-07",
+  "fetchedAt": "2026-12-07T16:55:20.494Z",
+  "totalRecords": 5217,
+  "activeWorks": 2287,
+  "onRoadToday": 813
  },
  "counts": {
   "disruptions": 2,
   "strikes": 2,
-  "works": 53,
-  "events": 2
+  "works": 15,
+  "events": 2,
+  "news": 1,
+  "weather": 1
  },
  "sources": [
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "events",
    "name": "Team-curated events (data/events.json)",
    "kind": "curated",
@@ -4606,17 +1317,16 @@ globalThis.TransportGapsToday = {
    "url": "https://github.com/evanjw2/Transport-gaps-map/blob/main/data/events.json"
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "mvg",
    "name": "MVG service notices",
    "kind": "live",
    "url": "https://www.mvg.de/dienste/betriebsaenderungen.html",
-   "note": "1 live incidents · 21 placed on the map · 0 stops not served · 5 with ways around · Headlines, lines and times only. Reuse permission still to be confirmed with MVG.",
-   "status": "ok",
-   "count": 38
+   "note": "fetch failed",
+   "status": "failed"
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "weather",
    "name": "Open-Meteo weather (14 districts)",
    "kind": "live",
@@ -4624,48 +1334,57 @@ globalThis.TransportGapsToday = {
    "license": "CC BY 4.0",
    "status": "ok",
    "count": 14,
-   "note": "☀️ Clear, 2.1°C"
+   "note": "⛅ Partly cloudy, 6.9°C"
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "dwd",
    "name": "DWD official weather warnings (via Bright Sky)",
    "kind": "official",
    "url": "https://brightsky.dev/",
    "license": "DWD open data",
    "status": "ok",
-   "count": 0
+   "count": 1
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "news-tz",
    "name": "tz.de München (headlines)",
    "kind": "lead",
    "url": "https://www.tz.de/muenchen/rssfeed.rdf",
    "note": "Headline + link only; never treated as confirmed.",
    "status": "ok",
-   "count": 0
+   "count": 1
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "roads",
    "name": "Munich roadworks (Mobilitätsreferat open data)",
    "kind": "official",
    "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata",
    "license": "dl-de/by-2-0",
-   "status": "ok",
-   "count": 833,
-   "note": "2367 works active today, 833 affect the road · records from 2026-12-16"
+   "status": "failed",
+   "note": "HTTP 503"
   },
   {
-   "fetchedAt": "2026-12-16T09:02:27.512Z",
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
+   "id": "roads",
+   "name": "Munich roadworks (Mobilitätsreferat open data)",
+   "kind": "official",
+   "url": "https://opendata.muenchen.de/dataset/baustellen_4_weeks_opendata",
+   "license": "dl-de/by-2-0",
+   "status": "stale",
+   "count": 813,
+   "note": "2287 works active today, 813 affect the road · records from 2026-12-07"
+  },
+  {
+   "fetchedAt": "2026-12-16T15:56:25.337Z",
    "id": "departures",
    "name": "MVG live departures (17 hubs)",
    "kind": "live",
    "url": "https://www.mvg.de/",
-   "note": "17/17 hubs · delayed/disrupted: U5, S1, S2, S3, S4, S5, S6, S7",
-   "status": "ok",
-   "count": 62
+   "note": "No hub answered",
+   "status": "failed"
   }
  ],
  "problems": [],
