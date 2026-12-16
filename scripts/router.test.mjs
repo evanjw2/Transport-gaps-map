@@ -4,10 +4,8 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 require('../extension/data/lines.js');
-require('../extension/data/today.js');
 const { createRouter, walkAround } = require('../extension/router.js');
 const LINES = globalThis.TransportGapsLines;
-const TODAY = globalThis.TransportGapsToday;
 const router = createRouter(LINES);
 
 const MARIENPLATZ = 'de:09162:2';
@@ -110,7 +108,7 @@ test('plans from coordinates, walking only when short', () => {
 test('no route returns null instead of throwing', () => {
   assert.equal(router.plan({ lat: 0, lng: 0 }, MARIENPLATZ), null);
   assert.equal(router.plan('not-a-station', MARIENPLATZ), null);
-  const dis = router.disruptions(TODAY.items, TODAY.network.lines, NOW);
+  const dis = router.disruptions([closureItem()], [], NOW);
   assert.ok(router.compare(MARIENPLATZ, FREIHEIT, { disruptions: dis }).summary);
 });
 
