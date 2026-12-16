@@ -74,9 +74,21 @@ test('closures are found, reported and routed around', () => {
 
 test('inactive or non-routable items are ignored', () => {
   const later = router.disruptions([closureItem({ start: '2026-11-30T19:00:00.000Z' })], [], NOW);
-  const announced = router.disruptions([closureItem({ status: 'announced' })], [], NOW);
+  const expected = router.disruptions([closureItem({ status: 'expected' })], [], NOW);
   const over = router.disruptions([closureItem({ end: '2026-11-30T16:30:00.000Z' })], [], NOW);
-  for (const d of [later, announced, over]) assert.deepEqual(d.closed, {});
+  for (const d of [later, expected, over]) assert.deepEqual(d.closed, {});
+});
+
+test('closed stops of an announced curated event are routed around', () => {
+  const dis = router.disruptions([closureItem({ status: 'announced' })], [], NOW);
+  assert.ok(dis.closed[`U6|${FREIHEIT}`]);
+});
+
+test('summary reads naturally when the detour takes the same time', () => {
+  const dis = router.disruptions([], [{ label: 'U6', avg: 10, cancelled: 0, status: 'late' }], NOW);
+  const { summary } = router.compare(MARIENPLATZ, router.search('studentenstadt', 1)[0].id, { disruptions: dis });
+  assert.doesNotMatch(summary, /same time than|than usual than/);
+  assert.match(summary, /(as|than) usual\.$/);
 });
 
 test('a fully-down line is avoided', () => {

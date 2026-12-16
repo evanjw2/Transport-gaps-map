@@ -45,5 +45,6 @@ jobs:
           git add extension/data/today.json extension/data/today.js extension/data/lines.js extension/munich-snapshot.js
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "chore: morning briefing $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          # Two runs close together (e.g. a push and a manual run) both rewrite the data files; keep this run's newer data.
+          git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

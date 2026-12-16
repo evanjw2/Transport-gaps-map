@@ -7,7 +7,8 @@
   const CHANGE_WALK = 2, TRANSFER_PENALTY = 1;
   const WALK_LINK_M = 700, ACCESS_M = 1500, ACCESS_N = 4, DIRECT_WALK_M = 3000;
   const RAIL = new Set(['ubahn', 'sbahn', 'tram']);
-  const ROUTABLE_STATUS = new Set(['live', 'official', 'demo']);
+  // 'announced' = curated events with a dated public source (their closedStops are documented as routed around); 'expected' is unconfirmed.
+  const ROUTABLE_STATUS = new Set(['live', 'official', 'demo', 'announced']);
   // Areas (protests, strikes in one district) and network-wide strikes are planned ahead, so announced ones count too.
   const AREA_STATUS = new Set(['live', 'official', 'demo', 'announced', 'expected']);
   const GATE_RING_M = 900, GATE_WALK_MAX_M = 2500; // gateways: open stations up to 900 m outside an area, linked by walks up to 2.5 km
@@ -506,9 +507,9 @@
       else if (hard.kind === 'down') problem = `Your usual route uses ${hard.line}, which is down right now (${hard.reason}).`;
       else problem = `Your usual route uses ${hard.line} ${hard.at} ${hard.station}, which isn't served right now.`;
       if (!around) return `${problem} No way around it found on rail or on foot.`;
-      const diff = extra > 0 ? `about ${extra} min longer` : extra < 0 ? `about ${-extra} min shorter` : 'about the same time';
+      const diff = extra > 0 ? `about ${extra} min longer than usual` : extra < 0 ? `about ${-extra} min shorter than usual` : 'about the same time as usual';
       const sameRoute = JSON.stringify(usual.legs.map((l) => [l.type, l.line, l.from.name, l.to.name])) === JSON.stringify(around.legs.map((l) => [l.type, l.line, l.from.name, l.to.name]));
-      if (sameRoute) return `${problem} It's still the best option: ${diff} than usual.`;
+      if (sameRoute) return `${problem} It's still the best option: ${diff}.`;
       return `${problem} ${describe(around)}: ${diff}.`;
     }
 
