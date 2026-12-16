@@ -610,8 +610,10 @@ export const LEVELS = [
 const weekday = date => new Intl.DateTimeFormat('en-GB', { timeZone: TIME_ZONE, weekday: 'long', day: 'numeric', month: 'short' }).format(date);
 const hhmm = date => new Intl.DateTimeFormat('en-GB', { timeZone: TIME_ZONE, hour: '2-digit', minute: '2-digit' }).format(date);
 
-export function buildHeadsUps({ items, weather, alerts = [], now }) {
+export function buildHeadsUps({ items, weather, alerts: allAlerts = [], now }) {
   const ups = [];
+  // A warning that starts tomorrow (e.g. frost from 17:00 the next day) must not raise today's status.
+  const alerts = allAlerts.filter(a => !a.start || localDay(new Date(a.start)) <= localDay(now));
   const wx = weather?.city;
   const wxLevel = wx?.level ?? 0;
   const alertLevel = Math.max(0, ...alerts.map(a => a.level));

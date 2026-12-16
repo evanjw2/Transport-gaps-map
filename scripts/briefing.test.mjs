@@ -138,6 +138,13 @@ test('heads-ups: stacked causes make a hotspot; roadworks alone do not', () => {
   assert.ok(ups.some(u => u.id === 'hu-weather'));
 });
 
+test('a weather warning starting tomorrow does not raise today', () => {
+  const at = start => ({ id: 'w', level: 2, event: 'Frost', headline: 'Frost warning', start, end: null });
+  const tomorrow = new Date(now.getTime() + 36 * 3600e3).toISOString();
+  assert.ok(!buildHeadsUps({ items: [], weather: null, alerts: [at(tomorrow)], now }).some(u => u.id === 'hu-weather'));
+  assert.ok(buildHeadsUps({ items: [], weather: null, alerts: [at(now.toISOString())], now }).some(u => u.id === 'hu-weather'));
+});
+
 test('briefing overall level ignores plan-ahead items', () => {
   const strike = { id: 's', cause: 'strike', severity: 3, status: 'announced', title: 'Strike', start: '2026-11-29T03:00:00+01:00', end: null, location: null };
   const briefing = buildBriefing({ now, items: [strike], weather: null, alerts: [], roads: null, sources: [] });
