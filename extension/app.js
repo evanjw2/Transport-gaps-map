@@ -25,6 +25,7 @@
     for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : String(kid));
     return el;
   }
+  const tipText = value => h('span', { text: value }); // Leaflet puts string tooltips in as HTML; data text must stay text
   const safeUrl = url => (typeof url === 'string' && /^https:\/\//.test(url) ? url : null);
   const ext = (text, url, className = 'btn') => safeUrl(url) && h('a', { class: className, href: url, target: '_blank', rel: 'noopener noreferrer' }, text);
   const gmapsUrl = loc => `https://www.google.com/maps/search/?api=1&query=${loc.lat.toFixed(6)},${loc.lng.toFixed(6)}`;
@@ -93,8 +94,8 @@
     switch (whenOf(item)) {
       case 'now': return (end ? `Now · until ${at(end)}` : 'Now') + series;
       case 'news': return start ? `Published ${at(start)}` : 'News';
-      case 'today': return `Today ${fmtTime.format(start)}${end ? `–${fmtTime.format(end)}` : ''}${series}`;
-      case 'upcoming': return `${fmtDay.format(start)}, ${fmtTime.format(start)}${series}`;
+      case 'today': return `Today ${fmtTime.format(start)}${end ? `–${at(end)}` : ''}${series}`;
+      case 'upcoming': return `${fmtDay.format(start)}, ${fmtTime.format(start)}${end && dayKey(end) !== dayKey(start) ? ` – ${at(end)}` : ''}${series}`;
       case 'ongoing': case 'roadworks': return end ? `Until ${fmtDay.format(end)}` : 'Ongoing';
       default: return '';
     }
@@ -128,17 +129,17 @@
   // ---------- header + hero ----------
   function renderFreshness() {
     const generated = new Date(data.generatedAt);
-    const hours = (Date.now() - generated) / 36e5;
     const el = $('freshness');
     el.title = `Briefing generated ${generated.toLocaleString('en-GB', { timeZone: TZ })} (Munich time)`;
     if (dayKey(generated) === dayKey(new Date())) { el.className = 'fresh ok'; el.textContent = `Updated ${fmtTime.format(generated)}`; }
-    else if (hours < 48) { el.className = 'fresh stale'; el.textContent = `From yesterday ${fmtTime.format(generated)}`; }
+    else if (dayKey(generated) === dayKey(new Date(Date.now() - DAY))) { el.className = 'fresh stale'; el.textContent = `From yesterday ${fmtTime.format(generated)}`; }
     else { el.className = 'fresh old'; el.textContent = `Outdated · ${fmtDay.format(generated)}`; }
   }
 
   // Heads-ups from the live line board (computed in the browser, so they follow the live data)
   function networkHeadsUps() {
-    if (!network?.lines) return [];
+    // the morning file's snapshot only stands in for live data on the day it was taken
+    if (!network?.lines || (!networkLive && dayKey(new Date(data.generatedAt)) !== dayKey(new Date()))) return [];
     const bad = network.lines.filter(l => (l.status === 'delayed' || l.status === 'disrupted') && !l.incident);
     const ups = [];
     const sbahn = bad.filter(l => l.mode === 'sbahn' && l.avg != null);
@@ -152,7 +153,10 @@
     return ups;
   }
   function currentHeadsUps() {
-    const fromData = (data.headsUps || []).filter(up => state.examples || !up.includesExamples);
+    const builtToday = dayKey(new Date(data.generatedAt)) === dayKey(new Date());
+    // a heads-up lasts while the item that triggered it (id "hu-<item id>") lasts; weather ones only on the day they were built
+    const stillOn = up => { const anchor = byId.get(up.id.slice(3)); return anchor ? whenOf(anchor) !== 'past' : builtToday; };
+    const fromData = (data.headsUps || []).filter(up => (state.examples || !up.includesExamples) && stillOn(up));
     const today = fromData.filter(up => !up.upcoming);
     return [...today, ...networkHeadsUps(), ...fromData.filter(up => up.upcoming)];
   }
@@ -184,7 +188,7 @@
         h('span', { class: `tag ${liveWeatherAt ? 'live' : 'official'}`, text: liveWeatherAt ? `Live ${fmtTime.format(liveWeatherAt)}` : `At ${fmtTime.format(new Date(data.generatedAt))}` }));
       strip.hidden = false;
     }
-    $('alerts').replaceChildren(...(data.alerts || []).map(alert => h('div', { class: 'alert-line' }, `⚠️ DWD: ${alert.headline}${alert.end ? ` · until ${untilLabel(new Date(alert.end))}` : ''}`)));
+    $('alerts').replaceChildren(...(data.alerts || []).map(alert => h('div', { class: 'alert-line' }, `⚠️ DWD: ${alert.headline}${alert.start && new Date(alert.start) > new Date() ? ` · from ${untilLabel(new Date(alert.start))}` : ''}${alert.end ? ` · until ${untilLabel(new Date(alert.end))}` : ''}`)));
 
     const counts = {};
     for (const item of items) if (visible(item) && whenOf(item) !== 'ongoing') counts[CAUSES[item.cause].group] = (counts[CAUSES[item.cause].group] || 0) + 1;
@@ -335,9 +339,12 @@
     if (!visible(item)) { state.examples = true; $('show-examples').checked = true; }
     if (whenOf(item) === 'ongoing') { state.ongoing = true; $('show-ongoing').checked = true; }
     state.filter = 'all'; state.query = ''; $('search').value = '';
+    const lineOff = state.line && !(item.lines || []).some(l => l.label === state.line);
+    if (lineOff) state.line = null;
     state.expanded.add(id);
     state.selected = id;
     renderAll();
+    if (lineOff) renderLineFocus();
     if (item.location) focusItem(item, false);
     if (scroll) { openFold('fold-list'); revealSheet('full'); scrollSheetTo($(`item-${id}`), 'center'); }
   }
@@ -440,6 +447,7 @@
 
   // ---------- map ----------
   const map = L.map('map', { preferCanvas: true, minZoom: 9, maxZoom: 18, zoomAnimation: !reduced, fadeAnimation: !reduced, tap: true }).setView([48.137, 11.575], 12);
+  const popupOpen = () => map.getPane('popupPane').childElementCount > 0; // redrawing a marker's layer closes its popup
   L.tileLayer('https://wmtsod1.bayernwolke.de/wmts/by_webkarte_grau/smerc/{z}/{x}/{y}', {
     minZoom: 9, maxZoom: 18, bounds: [[47.2, 9.9], [50.6, 13.9]], keepBuffer: 1,
     attribution: '<a href="https://geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf" target="_blank" rel="noopener noreferrer">© Bayerische Vermessungsverwaltung</a> · MVG · MVV (CC BY) · Open-Meteo · DWD · LH München',
@@ -517,7 +525,7 @@
       if (!up.location || up.upcoming) continue;
       const color = up.level >= 3 ? '#bc155a' : '#e08a12';
       L.circle([up.location.lat, up.location.lng], { radius: 450, color, weight: 2, dashArray: '6 6', fillColor: color, fillOpacity: 0.08, interactive: true })
-        .bindTooltip(`${up.title} · busy area (approximate)`, { sticky: true }).addTo(ringLayer);
+        .bindTooltip(tipText(`${up.title} · busy area (approximate)`), { sticky: true }).addTo(ringLayer);
     }
     // areas the trip planner routes around (protests, local strikes), while they are happening
     for (const item of items) {
@@ -548,7 +556,7 @@
       const [id, lat, lng, name] = station(i);
       const end = near.size <= 1;
       const dot = L.circleMarker([lat, lng], { pane: 'lines', radius: end ? 6.5 : strong ? 4.5 : 3, color, weight: end ? 4 : 3, fillColor: '#fff', fillOpacity: 1 });
-      dot.bindTooltip(end ? `${label} → ${name}` : name, { permanent: strong && end, direction: 'right', offset: [8, 0], className: `line-tip${end ? ' end' : ''}` });
+      dot.bindTooltip(tipText(end ? `${label} → ${name}` : name), { permanent: strong && end, direction: 'right', offset: [8, 0], className: `line-tip${end ? ' end' : ''}` });
       if (strong) bindBoard(dot, { id, name }, `${label} stops here`);
       dot.addTo(lineLayer);
     }
@@ -562,7 +570,7 @@
     return L.divIcon({ html: el, className: '', iconSize: [20, 20], iconAnchor: [10, 10], popupAnchor: [0, -10] });
   }
   function bindBoard(marker, stop, note) {
-    if (!stop.id) { marker.bindTooltip(stop.name); return; }
+    if (!stop.id) { marker.bindTooltip(tipText(stop.name)); return; }
     // Build the board once per opening (a function as popup content would be re-run on every update → loop).
     marker.bindPopup('Loading…', { maxWidth: 320, minWidth: 250 });
     marker.on('popupopen', () => {
@@ -601,7 +609,7 @@
       stopMarkers.set(a.to.id, marker);
       bounds.push([a.to.lat, a.to.lng]);
       const from = stops.find(st => st.name === a.from);
-      if (from) L.polyline([[from.lat, from.lng], [a.to.lat, a.to.lng]], { color: '#2f7d4f', weight: 4, dashArray: '1 8', lineCap: 'round' }).bindTooltip(`~${a.minutes} min walk (straight line, approximate)`).addTo(stopLayer);
+      if (from) L.polyline([[from.lat, from.lng], [a.to.lat, a.to.lng]], { color: '#2f7d4f', weight: 4, dashArray: '1 8', lineCap: 'round' }).bindTooltip(tipText(`~${a.minutes} min walk (straight line, approximate)`)).addTo(stopLayer);
     }
     if (item.location) bounds.push([item.location.lat, item.location.lng]);
     if (scrollToMap) revealMap();
@@ -628,6 +636,9 @@
   let router = null;
   const getRouter = () => (router ||= Router && LINES?.lines ? Router.createRouter(LINES) : null);
   const trip = { open: false, from: null, to: null, when: null, result: null, dis: null, live: null };
+  // Ends the user chose on this visit. Ends restored from storage or set by a "Try:" example only pre-fill the
+  // fields: a "Route to here" / "Plan a route around this" click must not silently plan from them.
+  const picked = { from: false, to: false };
   let tripDisruptions = null;
   let verifyToken = 0;
   const routeLayer = L.layerGroup().addTo(map);
@@ -676,9 +687,12 @@
   function openPlanner({ from, to, when } = {}) {
     if (!getRouter()) return;
     trip.open = true;
-    if (from !== undefined) trip.from = from;
-    if (to !== undefined) trip.to = to;
-    if (when !== undefined) trip.when = when;
+    if (from !== undefined || to !== undefined || when !== undefined) { // opened from a station, item or strike
+      for (const [key, value] of [['from', from], ['to', to]]) {
+        if (value !== undefined) { trip[key] = value; picked[key] = true; } else if (!picked[key]) trip[key] = null;
+      }
+      trip.when = when ?? null; // a departure board means "now", not the strike day planned before
+    }
     trip.result = null;
     renderPlanner();
     revealSheet(phone() ? 'full' : 'half');
@@ -698,6 +712,7 @@
   }
   function choose(key, point) {
     trip[key] = point;
+    picked[key] = true;
     trip.result = null;
     renderPlanner();
     if (trip.from && trip.to) runTrip();
@@ -761,7 +776,7 @@
         h('button', { class: 'close small', type: 'button', 'aria-label': 'Close the trip planner', onclick: closePlanner }, '✕')),
       h('div', { class: 'plan-fields' },
         tripField('from', 'From'),
-        h('button', { class: 'swap', type: 'button', 'aria-label': 'Swap start and destination', title: 'Swap', onclick: () => { [trip.from, trip.to] = [trip.to, trip.from]; trip.result = null; renderPlanner(); if (trip.from && trip.to) runTrip(); } }, '⇅'),
+        h('button', { class: 'swap', type: 'button', 'aria-label': 'Swap start and destination', title: 'Swap', onclick: () => { [trip.from, trip.to] = [trip.to, trip.from]; [picked.from, picked.to] = [picked.to, picked.from]; trip.result = null; renderPlanner(); if (trip.from && trip.to) runTrip(); } }, '⇅'),
         tripField('to', 'To')),
       times.length ? h('div', { class: 'plan-when', role: 'group', 'aria-label': 'When are you leaving?' },
         h('span', { class: 'plan-when-label', text: 'Leaving' }),
@@ -770,7 +785,7 @@
       h('div', { class: 'plan-tools' },
         trip.from ? null : h('button', { class: 'btn small', id: 'trip-locate', type: 'button', onclick: useMyLocation }, '📍 Start from my location'),
         examples.length ? h('span', { class: 'plan-try', text: 'Try:' }) : null,
-        ...examples.map(x => h('button', { class: 'btn small demo-btn', type: 'button', title: `${x.from.name} → ${x.to.name}${x.when ? ` · ${x.when.label}` : ''}`, onclick: () => { Object.assign(trip, { from: x.from, to: x.to, when: x.when, result: null }); renderPlanner(); runTrip(); } }, x.label))),
+        ...examples.map(x => h('button', { class: 'btn small demo-btn', type: 'button', title: `${x.from.name} → ${x.to.name}${x.when ? ` · ${x.when.label}` : ''}`, onclick: () => { Object.assign(trip, { from: x.from, to: x.to, when: x.when, result: null }); picked.from = picked.to = false; renderPlanner(); runTrip(); } }, x.label))),
       h('div', { id: 'trip-result', 'aria-live': 'polite' }));
     renderTripResult();
   }
@@ -786,7 +801,7 @@
     trip.dis = tripDisruptionsFor(trip.when);
     trip.result = getRouter().compare(routerPoint(trip.from), routerPoint(trip.to), { disruptions: trip.dis });
     trip.live = null;
-    store.set('trip', JSON.stringify({ from: trip.from, to: trip.to }));
+    if (picked.from && picked.to) store.set('trip', JSON.stringify({ from: trip.from, to: trip.to })); // examples aren't "your" trip
     renderTripResult();
     drawTrip({ fit });
     if (!trip.when) verifyTrip();
@@ -962,7 +977,7 @@
   function drawArea(layer, ar, { strong = false } = {}) {
     if (ar.lat == null) return null;
     const circle = L.circle([ar.lat, ar.lng], { radius: ar.radiusM, color: '#bc155a', weight: strong ? 3 : 2, dashArray: '8 6', fillColor: '#bc155a', fillOpacity: strong ? 0.14 : 0.1, interactive: true })
-      .bindTooltip(`${ar.reason} · ${ar.blocks.length || ar.stopsClosed.length ? 'transport affected inside' : 'area affected'}`, { sticky: true });
+      .bindTooltip(tipText(`${ar.reason} · ${ar.blocks.length || ar.stopsClosed.length ? 'transport affected inside' : 'area affected'}`), { sticky: true });
     circle.addTo(layer);
     if (strong) keep(L.marker([ar.lat + ar.radiusM / 111320, ar.lng], { icon: L.divIcon({ html: h('div', { class: 'area-label', text: `🚧 ${ar.label}` }), className: '', iconSize: [10, 10], iconAnchor: [5, 18] }), interactive: false, zIndexOffset: 950 }).addTo(layer));
     return circle;
@@ -992,11 +1007,11 @@
         const color = lineColor(leg.line, leg.mode);
         L.polyline(leg.latlngs, { pane: 'lines', color: '#fff', weight: 12, opacity: 0.95, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(routeLayer);
         L.polyline(leg.latlngs, { pane: 'lines', color, weight: 6, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(routeLayer);
-        for (const st of leg.stops.slice(1, -1)) L.circleMarker([st.lat, st.lng], { pane: 'lines', radius: 3.5, color, weight: 2, fillColor: '#fff', fillOpacity: 1 }).bindTooltip(st.name).addTo(routeLayer);
+        for (const st of leg.stops.slice(1, -1)) L.circleMarker([st.lat, st.lng], { pane: 'lines', radius: 3.5, color, weight: 2, fillColor: '#fff', fillOpacity: 1 }).bindTooltip(tipText(st.name)).addTo(routeLayer);
         for (const st of [leg.from, leg.to]) {
           if (gateIds.has(st.id)) continue;
           const marker = L.circleMarker([st.lat, st.lng], { pane: 'lines', radius: 6, color: '#253731', weight: 3, fillColor: '#fff', fillOpacity: 1 });
-          marker.bindTooltip(`${leg.line} · ${st.name}`, { direction: 'right', offset: [8, 0], className: 'line-tip' });
+          marker.bindTooltip(tipText(`${leg.line} · ${st.name}`), { direction: 'right', offset: [8, 0], className: 'line-tip' });
           bindBoard(marker, st, st === leg.from ? `Board ${leg.line}${leg.headsign ? ` towards ${leg.headsign}` : ''}` : `Get off ${leg.line}`);
           marker.addTo(routeLayer);
         }
@@ -1019,7 +1034,7 @@
       keep(marker.addTo(routeLayer));
     }
     for (const [p, letter] of [[trip.from, 'A'], [trip.to, 'B']]) {
-      keep(L.marker([p.lat, p.lng], { icon: L.divIcon({ html: h('div', { class: `trip-end trip-${letter}`, text: letter }), className: '', iconSize: [28, 28], iconAnchor: [14, 14] }), title: p.name, zIndexOffset: 1000 }).bindTooltip(p.name).addTo(routeLayer));
+      keep(L.marker([p.lat, p.lng], { icon: L.divIcon({ html: h('div', { class: `trip-end trip-${letter}`, text: letter }), className: '', iconSize: [28, 28], iconAnchor: [14, 14] }), title: p.name, zIndexOffset: 1000 }).bindTooltip(tipText(p.name)).addTo(routeLayer));
       pts.push([p.lat, p.lng]);
     }
     setTripMode(true);
@@ -1117,8 +1132,8 @@
       h('div', { class: 'lf-sub', text: notices.length ? `${notices.length} MVG notice${notices.length > 1 ? 's' : ''} for ${state.line} below.` : `No MVG notices for ${state.line}. Delays are measured live at stations.` }),
       hasPath(state.line) ? h('div', { class: 'lf-legend' }, h('span', { class: 'lf-swatch', style: { '--lc': LINE_COLORS[state.line] || MODE_COLORS[l?.mode] || '#555' } }), 'Highlighted on the map through its stations (MVV timetable). Tap a station for live departures.') : h('div', { class: 'lf-sub', text: 'No path available for this line (buses are not drawn).' }));
   }
-  function selectLine(label, scroll) {
-    state.line = state.line === label ? null : label;
+  function selectLine(label, force) {
+    state.line = force || state.line !== label ? label : null;
     if (state.line) { state.filter = 'all'; state.ongoing = true; $('show-ongoing').checked = true; }
     state.selected = null;
     stopLayer.clearLayers();
@@ -1173,8 +1188,8 @@
       if (!fresh.hubsOk) return;
       network = fresh;
       networkLive = true;
-      refreshTrip();
-      renderNetwork(); renderHubs(); renderHero(); renderHeadsUps(); renderPins();
+      renderNetwork(); renderHero(); renderHeadsUps();
+      if (!popupOpen()) { refreshTrip(); renderHubs(); renderPins(); }
     } catch { /* keep the previous numbers */ }
   }
 
@@ -1329,6 +1344,6 @@
   refreshNetwork();
   setInterval(refreshNetwork, 2 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - new Date(network?.updatedAt || 0) > 90000) refreshNetwork(); });
-  setInterval(() => { refreshWeather(); renderFreshness(); renderAll(); }, 10 * 60 * 1000);
+  setInterval(() => { refreshWeather(); renderFreshness(); if (!popupOpen()) renderAll(); }, 10 * 60 * 1000);
   if (location.hash === '#share') openShare();
 })();
